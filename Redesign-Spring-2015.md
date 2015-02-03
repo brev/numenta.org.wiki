@@ -2,22 +2,28 @@
 
 # Numenta.org Redesign Spring 2015
 
-* Previous Incarnation:
-  * [Previous Traffic Map](https://docs.google.com/a/numenta.com/drawings/d/12JcNWn0QscE9f7PRIJIzDg5oFKqtsBOmwUPTThmmXU8/edit?usp=sharing)
-  * [Previous Sitemap](https://docs.google.com/a/numenta.com/drawings/d/1haT82gO9BkA3nutYQhEN-DnrlRc1CF1NuZmpznXwr9o/edit?usp=sharing)
+## Context
+
+### Previous Site
+  
+* [Previous Traffic Map](https://docs.google.com/a/numenta.com/drawings/d/12JcNWn0QscE9f7PRIJIzDg5oFKqtsBOmwUPTThmmXU8/edit?usp=sharing)
+* [Previous Sitemap](https://docs.google.com/a/numenta.com/drawings/d/1haT82gO9BkA3nutYQhEN-DnrlRc1CF1NuZmpznXwr9o/edit?usp=sharing)
+
+### Visitor Aspects
+
+* First Time (50%) **vs** Heavy Returning
+* [NuPIC Consumer Engagement Strategy](https://github.com/numenta/nupic/wiki/NuPIC-Consumer-Engagement-Strategy)
+  * Consumer **vs** Contributor
+  * Beginner **...** Expert
+* Site Section (more below)
+
+### Technology:
+  
 * No backend technology changes required.
 * Frontend technologies to be slightly modernized.
 
 
-## Planning
-
-### Visitor Aspects
-
-* First Time *vs.* Heavy Returning
-* [NuPIC Consumer Engagement Strategy](https://github.com/numenta/nupic/wiki/NuPIC-Consumer-Engagement-Strategy)
-  * Consumer *vs.* Contributor
-  * Beginner *...* Expert
-* Site Section (more below)
+## New Content
 
 ### Site Sections
 
@@ -69,19 +75,18 @@ Social will be intermixed heavily throughout:
 * Events
 * etc.
 
+### Site Structure
 
-## Site Structure
+#### Navigation
 
-### Navigation
-
-#### Header
+##### Header
 
 * Logo (link to HOME)
 * "NuPIC" Title
 * "Numenta Platform for Machine Intelligence"
 * Short text NuPIC Intro description.
 
-#### Footer
+##### Footer
 
 * Social Links
 * About Numenta
@@ -101,10 +106,9 @@ Social will be intermixed heavily throughout:
   * Sitemap
 * Copyright
 
+#### Pages and Sections
 
-### Pages and Sections
-
-#### HOME `/`
+##### HOME `/`
 
 * Intro: Longer text/etc NuPIC Intro descriptions.
   * Topics??
@@ -125,13 +129,13 @@ Social will be intermixed heavily throughout:
 * Community
 * Latest
 
-#### DOCS `/docs/`
+##### DOCS `/docs/`
 
-#### THEORY `/theory/`
+##### THEORY `/theory/`
 
-#### COMMUNITY `/community/`
+##### COMMUNITY `/community/`
 
-#### LATEST
+##### LATEST
 
 * BLOG `/blog/`
 * NEWS `/news/`
