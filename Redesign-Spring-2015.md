@@ -9,7 +9,7 @@ WIP!!
 * [Previous Sitemap](https://docs.google.com/a/numenta.com/drawings/d/1haT82gO9BkA3nutYQhEN-DnrlRc1CF1NuZmpznXwr9o/edit?usp=sharing)  
 * [Previous Traffic Map](https://docs.google.com/a/numenta.com/drawings/d/12JcNWn0QscE9f7PRIJIzDg5oFKqtsBOmwUPTThmmXU8/edit?usp=sharing)
 
-### Visitor Aspects
+## Visitor Aspects
 
 * First Time (50%) `vs` Heavy Returning
 * [NuPIC Consumer Engagement Strategy](https://github.com/numenta/nupic/wiki/NuPIC-Consumer-Engagement-Strategy)
@@ -17,7 +17,7 @@ WIP!!
   * Beginner `...` Expert
 * Site Section (more below)
 
-### Technology:
+## Technology:
   
 * No backend technology changes required.
 * Frontend technologies to be slightly modernized.
