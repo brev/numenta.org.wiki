@@ -1,10 +1,8 @@
-# WIP !!
+WIP!! **Numenta.org Redesign Spring 2015**
 
-# Numenta.org Redesign Spring 2015
+# Context
 
-## Context
-
-### Previous Site
+## Previous Site
 
 * [Previous Sitemap](https://docs.google.com/a/numenta.com/drawings/d/1haT82gO9BkA3nutYQhEN-DnrlRc1CF1NuZmpznXwr9o/edit?usp=sharing)  
 * [Previous Traffic Map](https://docs.google.com/a/numenta.com/drawings/d/12JcNWn0QscE9f7PRIJIzDg5oFKqtsBOmwUPTThmmXU8/edit?usp=sharing)
@@ -23,43 +21,43 @@
 * Frontend technologies to be slightly modernized.
 
 
-## New Content
+# New Content
 
-### Info Hierarchy
+## Info Hierarchy
 
-#### 0 Social
+### 0 Social
 
 Social will be intermixed heavily throughout:
 
-#### 1 Intro
+### 1 Intro
 
 * Flash introduction to NuPIC. 
 * Placed on header of every page. 
 * Further intro details at top of HOME page. 
 * The lightspeed Who, What, When, Where, Why and How of NuPIC.
 
-#### 2 Start  
+### 2 Start  
 
 * Getting started with NuPIC. 
 * This will be the main content at top of HOME page. 
 * Help visitor Install and Run NuPIC, quick and easy. 
 * Link to Docs, Theory, and Community content (below).
 
-#### 3 Docs
+### 3 Docs
 
 * NuPIC Code Documentation and Tech Reference. 
 * Small intro on the HOME page with links to many other specific DOCS pages under this section. 
 * From Beginner Tutorials to Advanced Topics and guides. 
 * Link to Theory and Community content (below).
 
-#### 4 Theory
+### 4 Theory
 
 * NuPIC Theory, Neuroscience, Brains. 
 * Small intro on the HOME page with links to many other specific THEORY pages under this section. 
 * SEO Topic pages. 
 * Link to Docs and Community content.
 
-#### 5 Community
+### 5 Community
 
 * Visitors can give back and contribute to the community. 
 * Small intro on the HOME page with links to many other specific COMMUNITY pages under this section. 
@@ -67,7 +65,7 @@ Social will be intermixed heavily throughout:
   * [NuPIC Consumer Engagement Strategy](https://github.com/numenta/nupic/wiki/NuPIC-Consumer-Engagement-Strategy)
 * Link to Docs, Theory, and Community content (above).
 
-#### 6 Latest
+### 6 Latest
 
 * Latest updates about NuPIC, Theory, and Community. 
 * Blogs
@@ -75,18 +73,18 @@ Social will be intermixed heavily throughout:
 * Events
 * etc.
 
-### Site Structure
+## Site Structure
 
-#### Navigation
+### Navigation
 
-##### Header
+#### Header
 
 * Logo (link to HOME)
 * "NuPIC" Title
 * "Numenta Platform for Machine Intelligence"
 * Short text NuPIC Intro description.
 
-##### Footer
+#### Footer
 
 * Social Links
 * About Numenta
@@ -106,9 +104,9 @@ Social will be intermixed heavily throughout:
   * Sitemap
 * Copyright
 
-#### Pages and Sections
+### Pages and Sections
 
-##### HOME `/`
+#### HOME `/`
 
 * Intro: Longer text/etc NuPIC Intro descriptions.
   * Topics??
@@ -129,22 +127,22 @@ Social will be intermixed heavily throughout:
 * Community
 * Latest
 
-##### DOCS `/docs/`
+#### DOCS `/docs/`
 
-##### THEORY `/theory/`
+#### THEORY `/theory/`
 
-##### COMMUNITY `/community/`
+#### COMMUNITY `/community/`
 
-##### LATEST
+#### LATEST
 
 * BLOG `/blog/`
 * NEWS `/news/`
 * EVENTS `/events/`
 
 
-## Effort
+# Effort
 
-### Tasks
+## Tasks
 
 TBD: JIRAs
 
