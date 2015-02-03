@@ -145,8 +145,20 @@ Social will be intermixed heavily throughout:
 TBD: JIRAs
 
 1. Design
-  1. Design new overall site structure and info hierarchy
+  1. Numenta .ORG vs .COM
+    1. SEO plan?
+    1. Dupe content? FAQs, SEO pages, how to split? Guide.
+  1. Finish this document (new info hierarchy, etc)
+  1. Finish new Sitemap
+  1. Sync with Matt
+    1. Jeff involvement?
+      1. Community involvement?
+  1. Design page XXX
   1. Design page XXX
 1. Develop
   1. Develop page XXX
+  1. Develop page XXX
   1. Install Sitemap.xml plugin
+  1. Schema.org JSON-LD
+  1. RSS Feeds all good?
+  1. Validations html, etc.
