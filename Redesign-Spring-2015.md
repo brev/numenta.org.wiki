@@ -1,10 +1,12 @@
 # WIP !!
+
 # Numenta.org Redesign Spring 2015
+
 * Previous Incarnation:
   * [Previous Traffic Map](https://docs.google.com/a/numenta.com/drawings/d/12JcNWn0QscE9f7PRIJIzDg5oFKqtsBOmwUPTThmmXU8/edit?usp=sharing)
   * [Previous Sitemap](https://docs.google.com/a/numenta.com/drawings/d/1haT82gO9BkA3nutYQhEN-DnrlRc1CF1NuZmpznXwr9o/edit?usp=sharing)
-* New Assets:
-  * Coming soon.
+* No backend technology changes required.
+* Frontend technologies to be slightly modernized.
 
 
 ## Planning
@@ -100,7 +102,7 @@ Social will be intermixed heavily throughout:
 * Copyright
 
 
-### Pages
+### Pages and Sections
 
 #### HOME `/`
 
@@ -134,3 +136,17 @@ Social will be intermixed heavily throughout:
 * BLOG `/blog/`
 * NEWS `/news/`
 * EVENTS `/events/`
+
+
+## Effort
+
+### Tasks
+
+TBD: JIRAs
+
+1. Design
+  1. Design new overall site structure and info hierarchy
+  1. Design page XXX
+1. Develop
+  1. Develop page XXX
+  1. Install Sitemap.xml plugin
