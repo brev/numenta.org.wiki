@@ -161,4 +161,6 @@ TBD: JIRAs
   1. Install Sitemap.xml plugin
   1. Schema.org JSON-LD
   1. RSS Feeds all good?
+  1. Bad URL report + rewrites
+  1. old /tools/, /docs/ dirs?
   1. Validations html, etc.
