@@ -11,10 +11,10 @@
 
 ### Visitor Aspects
 
-* First Time (50%) **vs** Heavy Returning
+* First Time (50%) `vs` Heavy Returning
 * [NuPIC Consumer Engagement Strategy](https://github.com/numenta/nupic/wiki/NuPIC-Consumer-Engagement-Strategy)
-  * Consumer **vs** Contributor
-  * Beginner **...** Expert
+  * Consumer `vs` Contributor
+  * Beginner `...` Expert
 * Site Section (more below)
 
 ### Technology:
