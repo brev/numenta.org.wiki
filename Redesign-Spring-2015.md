@@ -1,8 +1,6 @@
-WIP!! 
+**WIP !!!**
 
-**Numenta.org Redesign Spring 2015**
-
-# Context
+# Numenta.org Redux Spring 2015
 
 ## Previous Site
 
@@ -24,7 +22,7 @@ WIP!!
 * Frontend technologies to be slightly modernized.
 
 
-# New Content
+# Plan
 
 ## Info Hierarchy
 
@@ -75,6 +73,7 @@ Social will be intermixed heavily throughout:
 * News
 * Events
 * etc.
+
 
 ## Site Structure
 
@@ -143,9 +142,9 @@ Social will be intermixed heavily throughout:
 * EVENTS `/events/`
 
 
-# Effort
+## Effort
 
-## Tasks
+### Tasks
 
 TBD: JIRAs
 
