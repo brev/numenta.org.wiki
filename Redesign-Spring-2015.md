@@ -25,7 +25,7 @@
 
 ## New Content
 
-### Site Sections
+### Info Hierarchy
 
 #### 0 Social
 
