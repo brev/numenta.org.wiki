@@ -28,7 +28,7 @@ Social will be intermixed heavily throughout:
 * Flash introduction to NuPIC. 
 * Placed on header of every page. 
 * Further intro details at top of HOME page. 
-* The Who, What, When, Where, Why and How of NuPIC.
+* The lightspeed Who, What, When, Where, Why and How of NuPIC.
 
 #### 2 Start  
 
