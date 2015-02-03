@@ -1,1 +1,1 @@
-* New plan
+* New Plan
