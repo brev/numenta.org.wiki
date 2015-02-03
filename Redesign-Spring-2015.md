@@ -168,4 +168,5 @@ TBD: JIRAs
   1. RSS Feeds all good?
   1. Bad URL report + rewrites
   1. old /tools/, /docs/ dirs?
+  1. Hackathon slides JS update
   1. Validations html, etc.
