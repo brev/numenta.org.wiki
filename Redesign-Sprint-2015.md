@@ -1,0 +1,135 @@
+# Numenta.org Redesign Spring 2015
+* Previous Incarnation:
+  * [Previous Traffic Map](https://docs.google.com/a/numenta.com/drawings/d/12JcNWn0QscE9f7PRIJIzDg5oFKqtsBOmwUPTThmmXU8/edit?usp=sharing)
+  * [Previous Sitemap](https://docs.google.com/a/numenta.com/drawings/d/1haT82gO9BkA3nutYQhEN-DnrlRc1CF1NuZmpznXwr9o/edit?usp=sharing)
+* New Assets:
+  * Coming soon.
+
+
+## Planning
+
+### Visitor Aspects
+
+* First Time *vs.* Heavy Returning
+* [NuPIC Consumer Engagement Strategy](https://github.com/numenta/nupic/wiki/NuPIC-Consumer-Engagement-Strategy)
+  * Consumer *vs.* Contributor
+  * Beginner *...* Expert
+* Site Section (more below)
+
+### Site Sections
+
+#### 0 Social
+
+Social will be intermixed heavily throughout:
+
+#### 1 Intro
+
+* Flash introduction to NuPIC. 
+* Placed on header of every page. 
+* Further intro details at top of HOME page. 
+* The Who, What, When, Where, Why and How of NuPIC.
+
+#### 2 Start  
+
+* Getting started with NuPIC. 
+* This will be the main content at top of HOME page. 
+* Help visitor Install and Run NuPIC, quick and easy. 
+* Link to Docs, Theory, and Community content (below).
+
+#### 3 Docs
+
+* NuPIC Code Documentation and Tech Reference. 
+* Small intro on the HOME page with links to many other specific DOCS pages under this section. 
+* From Beginner Tutorials to Advanced Topics and guides. 
+* Link to Theory and Community content (below).
+
+#### 4 Theory
+
+* NuPIC Theory, Neuroscience, Brains. 
+* Small intro on the HOME page with links to many other specific THEORY pages under this section. 
+* SEO Topic pages. 
+* Link to Docs and Community content.
+
+#### 5 Community
+
+* Visitors can give back and contribute to the community. 
+* Small intro on the HOME page with links to many other specific COMMUNITY pages under this section. 
+* Drive visitor from Watcher/Beginner to Committer/Expert
+  * [NuPIC Consumer Engagement Strategy](https://github.com/numenta/nupic/wiki/NuPIC-Consumer-Engagement-Strategy)
+* Link to Docs, Theory, and Community content (above).
+
+#### 6 Latest
+
+* Latest updates about NuPIC, Theory, and Community. 
+* Blogs
+* News
+* Events
+* etc.
+
+
+## Site Structure
+
+### Navigation
+
+#### Header
+
+* Logo (link to HOME)
+* "NuPIC" Title
+* "Numenta Platform for Machine Intelligence"
+* Short text NuPIC Intro description.
+
+#### Footer
+
+* Social Links
+* About Numenta
+  * Grok core
+  * Other Apps
+* Nav Links:
+  * Intro
+  * Start
+  * Docs
+  * Theory
+  * Community
+  * Latest
+* Other Links:
+  * FAQ
+  * Privacy Policy
+  * Terms of Usage
+  * Sitemap
+* Copyright
+
+
+### Pages
+
+#### HOME `/`
+
+* Intro: Longer text/etc NuPIC Intro descriptions.
+  * Topics??
+    * Features
+    * Mission
+    * Brain/Neuro
+    * WWWWWH
+    * Unique
+    * Open
+    * Quotes/Praise
+    * For All
+    * What’s next
+* Start
+  * Topics??
+    - 
+* Docs
+* Theory
+* Community
+* Latest
+
+#### DOCS `/docs/`
+
+#### THEORY `/theory/`
+
+#### COMMUNITY `/community/`
+
+#### LATEST
+
+* BLOG `/blog/`
+* NEWS `/news/`
+* EVENTS `/events/`
