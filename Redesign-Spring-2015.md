@@ -1,4 +1,6 @@
-WIP!! **Numenta.org Redesign Spring 2015**
+WIP!! 
+
+**Numenta.org Redesign Spring 2015**
 
 # Context
 
