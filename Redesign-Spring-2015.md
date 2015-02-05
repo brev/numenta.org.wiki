@@ -78,7 +78,7 @@ Social will be intermixed heavily throughout:
 * Blogs
 * News
 * Events
-* etc.
+* Media
 
 
 ## Site Structure
@@ -230,8 +230,13 @@ Social will be intermixed heavily throughout:
 #### LATEST
 
 * BLOG `/blog/`
+  * BLOGITEMs `/blog/*`
 * NEWS `/news/`
+  * NEWSITEMs `/news/*`
 * EVENTS `/events/`
+  * EVENTITEMs `/events/*`
+* MEDIA `/media/`
+  * MEDIAITEMs `/media/*`
 
 #### Other
 
