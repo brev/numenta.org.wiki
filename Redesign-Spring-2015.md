@@ -228,7 +228,7 @@ Social will be intermixed heavily throughout:
   * Mailing Lists
   * Other Xmit / Groups
   * IRC/Chat -CONTACT
-  * Code of Conduct
+  * Codes of CONDUCT `/community/conduct`
   * Other Comms
 
 #### LATEST
@@ -238,14 +238,15 @@ Social will be intermixed heavily throughout:
 * NEWS `/news/`
   * NEWSITEMs `/news/*`
 * EVENTS `/events/`
+  * EVENTITEMs `/events/*`
   * topics??
+    * Link to codes of CONDUCT
     * Calendar
     * Meetups
     * Sprint Plan
     * Open Office Hr
     * HACKathons `/events/hack/*` ??
     * SON seasons of nupic `/events/son/*` ??
-  * EVENTITEMs `/events/*`
 * MEDIA `/media/`
   * MEDIAITEMs `/media/*`
 
