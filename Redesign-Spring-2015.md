@@ -100,6 +100,7 @@ Social will be intermixed heavily throughout:
   * Community
   * Latest
 * Other Links:
+  * Help
   * FAQ
 
 #### Footer
@@ -116,6 +117,7 @@ Social will be intermixed heavily throughout:
   * Community
   * Latest
 * Other Links:
+  * Help
   * FAQ
   * Privacy Policy
   * Terms of Usage
