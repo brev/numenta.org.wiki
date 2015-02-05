@@ -234,9 +234,14 @@ Social will be intermixed heavily throughout:
 * NEWS `/news/`
   * NEWSITEMs `/news/*`
 * EVENTS `/events/`
+  * topics??
+    * Calendar
+    * Meetups
+    * Sprint Plan
+    * Open Office Hr
+    * HACKathons `/events/hack/*` ??
+    * SON seasons of nupic `/events/son/*` ??
   * EVENTITEMs `/events/*`
-  * HACKathons `/events/hack/*` ??
-  * SON seasons of nupic `/events/son/*` ??
 * MEDIA `/media/`
   * MEDIAITEMs `/media/*`
 
