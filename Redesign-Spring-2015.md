@@ -210,7 +210,7 @@ Social will be intermixed heavily throughout:
   * CONTRUBUTORS `/community/contributors`
   * Contrib Guidelines
   * Contrib Lic.
-  * Community Content
+  * Community CONTENT `/community/content`
   * Build Status
   * Mission Full
   * Roadmap / Next
