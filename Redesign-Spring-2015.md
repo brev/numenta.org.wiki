@@ -146,16 +146,80 @@ Social will be intermixed heavily throughout:
 
 #### DOCS `/docs/`
 
+* Index
+* sub-pages `/docs/*`
+  * Examples
+  * Tutorials
+  * Guides
+  * Docs
+  * API
+  * Manuals
+  * Code Snipps
+  * Wiki
+  * Bugs, Iss, PR
+  * FAQ
+  * Lead 2 Theory and Comm
+
 #### THEORY `/theory/`
 
+* Index
+* sub-pages `/theory/*` or SEO pages? `/*`
+  * NuPIC
+  * Brain/Neuro
+  * HTM
+    * Hero
+    * Online Learning
+    * SDRs
+  * Whitepaper
+  * Features
+  * Who What Why Where When How
+  *  Unique
+  * Streaming
+  * Fast vs Big D
+  * For All
+  * Open
+  * Quotes/Praise
+  * What’s next
+  * Licenses
+  * Wiki
+  * FAQ
+  * Lead 2 Community
+
 #### COMMUNITY `/community/`
+
+* Index
+* sub-pages `/community/*`
+  * GET STARTED link
+  * Downloads
+  * Get Involve / Contrib
+  * Team
+  * <= ? Roadmap
+  * Committers
+  * Contributors
+  * Contrib Guidelines
+  * Contrib Lic.
+  * Community Content
+  * Build Status
+  * Mission Full
+  * Roadmap / Next
+  * Repos/Src
+  * Build, Test, Mod
+  * Bugs, Iss, PR
+  * Licenses
+  * Contrib Lic
+  * Wiki
+  * FAQ
+  * Mailing Lists
+  * Other Xmit / Groups
+  * IRC/Chat -CONTACT
+  * Code of Conduct
+  * Other Comms
 
 #### LATEST
 
 * BLOG `/blog/`
 * NEWS `/news/`
 * EVENTS `/events/`
-
 
 ## Effort
 
