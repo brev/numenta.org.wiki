@@ -116,7 +116,7 @@ Social will be intermixed heavily throughout:
 
 #### HOME `/`
 
-* Intro: Longer text/etc NuPIC Intro descriptions.
+* Intro: Longer text/etc NuPIC Intro descriptions.  (OWN PAGE?!)
   * Topics??
     * Features
     * Mission
@@ -127,9 +127,18 @@ Social will be intermixed heavily throughout:
     * Quotes/Praise
     * For All
     * What’s next
-* Start
+* Start - Get started! Install and run. (OWN PAGE?!)
   * Topics??
-    - 
+    * Pre/Req
+    * pip/Install
+    * Downloads link
+    * Run
+    * Repos/Src  
+    * src D/L
+    * Build
+    * Test
+    * Simple Mod
+    * Lead 2 Docs and FAQ
 * Docs
 * Theory
 * Community
