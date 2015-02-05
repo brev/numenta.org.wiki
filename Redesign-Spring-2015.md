@@ -217,7 +217,11 @@ Social will be intermixed heavily throughout:
   * Repos/Src
   * Build, Test, Mod
   * Bugs, Iss, PR
-  * Licenses
+  * LICENSES `/community/license`
+    * Licenses
+    * Patents
+    * CONTRIButor license `/community/license/contrib`
+    * Translations
   * Contrib Lic
   * Wiki
   * FAQ
