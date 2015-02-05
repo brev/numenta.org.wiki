@@ -202,12 +202,12 @@ Social will be intermixed heavily throughout:
 * Index
 * sub-pages `/community/*`
   * GET STARTED link
-  * Downloads
-  * Get Involve / Contrib
+  * Downloads 
+  * Get Involve / Contrib - how to help
   * Team
-  * <= ? Roadmap
-  * Committers
-  * Contributors
+  * Roadmap
+  * COMMITTERS `/community/committers`
+  * CONTRUBUTORS `/community/contributors`
   * Contrib Guidelines
   * Contrib Lic.
   * Community Content
