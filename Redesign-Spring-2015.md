@@ -130,6 +130,7 @@ Social will be intermixed heavily throughout:
 
 * Intro: Longer text/etc NuPIC Intro descriptions.  (OWN PAGE?!)
   * Topics??
+    * (Could put some at top, and some at bottom before footer?)
     * Features
     * Mission
     * Brain/Neuro
