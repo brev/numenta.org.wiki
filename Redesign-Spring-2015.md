@@ -182,7 +182,7 @@ Social will be intermixed heavily throughout:
     * Hero
     * Online Learning
     * SDRs
-  * Whitepaper
+  * Whitepaper desc and link!
   * Features
   * Who What Why Where When How
   *  Unique
