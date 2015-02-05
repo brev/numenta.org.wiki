@@ -225,7 +225,7 @@ Social will be intermixed heavily throughout:
   * Contrib Lic
   * Wiki
   * FAQ
-  * Mailing Lists
+  * Mailing LISTS `/community/lists`
   * Other Xmit / Groups
   * IRC/Chat -CONTACT
   * Codes of CONDUCT `/community/conduct`
