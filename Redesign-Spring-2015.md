@@ -235,6 +235,8 @@ Social will be intermixed heavily throughout:
   * NEWSITEMs `/news/*`
 * EVENTS `/events/`
   * EVENTITEMs `/events/*`
+  * HACKathons `/events/hack/*` ??
+  * SON seasons of nupic `/events/son/*` ??
 * MEDIA `/media/`
   * MEDIAITEMs `/media/*`
 
