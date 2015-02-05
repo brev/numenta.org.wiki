@@ -87,10 +87,20 @@ Social will be intermixed heavily throughout:
 
 #### Header
 
-* Logo (link to HOME)
-* "NuPIC" Title
-* "Numenta Platform for Machine Intelligence"
-* Short text NuPIC Intro description.
+* Brand
+  * Logo (link to HOME)
+  * "NuPIC" Title
+  * "Numenta Platform for Machine Intelligence"
+  * Short text NuPIC Intro description.
+* Search
+* Nav Links:
+  * Start
+  * Docs
+  * Theory
+  * Community
+  * Latest
+* Other Links:
+  * FAQ
 
 #### Footer
 
@@ -220,6 +230,16 @@ Social will be intermixed heavily throughout:
 * BLOG `/blog/`
 * NEWS `/news/`
 * EVENTS `/events/`
+
+#### Other
+
+* SEARCH results `/search`
+* FAQ `/faq`
+* HELP `/help`
+* PRIVACY policy `/privacy` legal sub?
+* TERMS of usage `/terms` legal sub?
+* SITEMAP `/sitemap`
+
 
 ## Effort
 
