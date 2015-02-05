@@ -47,7 +47,7 @@ Social will be intermixed heavily throughout:
 
 * Getting started with NuPIC. 
 * This will be the main content at top of HOME page. 
-* Help visitor Install and Run NuPIC, quick and easy. 
+* Help visitor Install and Run NuPIC, quick and easy.
 * Link to Docs, Theory, and Community content (below).
 
 ### 3 Docs
@@ -247,6 +247,17 @@ Social will be intermixed heavily throughout:
 
 #### Other
 
+* DOWNLOAD `/download`
+  * Versions
+  * Platforms
+  * Binaries/Fmts
+  * Packages
+  * Stable/Devel
+  * Latest
+  * Stats
+  * Notes
+  * Checksums
+  * PORTS `/download/ports`
 * SEARCH results `/search`
 * FAQ `/faq`
 * HELP `/help`
