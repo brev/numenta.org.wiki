@@ -274,10 +274,6 @@ Social will be intermixed heavily throughout:
 
 ## Effort
 
-### Tasks
-
-TBD: JIRAs
-
 1. Design
   1. Prep
     1. Numenta .ORG vs .COM
@@ -287,6 +283,7 @@ TBD: JIRAs
     1. Strong Calls to Action
     1. Finish this document (new info hierarchy, etc)
     1. Finish new Sitemap
+    1. *Create JIRAs!!*
     1. Sync with Matt
       1. Jeff involvement?
         1. Community involvement?
