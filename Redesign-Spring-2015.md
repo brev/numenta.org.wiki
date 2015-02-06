@@ -126,8 +126,10 @@ Social will be intermixed heavily throughout:
 
 ### Pages and Sections
 
-  Key: 
+---
+Key: 
 > **PAGE `/url/`**
+---
 
 #### HOME `/`
 
