@@ -23,6 +23,8 @@
   
 * No backend technology changes required.
 * Frontend technologies to be slightly modernized.
+* Support a wide variety of clients! This is key for a serious open source project.
+  * This means old/crazy browsers should be able to navigate the meat of the site easily.
 
 ### Design
 
