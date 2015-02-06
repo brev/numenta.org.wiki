@@ -91,7 +91,7 @@ Social will be intermixed heavily throughout:
   * Logo (link to HOME)
   * "NuPIC" Title
   * "Numenta Platform for Machine Intelligence"
-  * Short text NuPIC Intro description.
+  * Flash short text NuPIC Intro description.
 * Search
 * Nav Links:
   * Start
@@ -134,7 +134,7 @@ Social will be intermixed heavily throughout:
     * Features
     * Mission
     * Brain/Neuro
-    * WWWWWH
+    * Who What Why Where How simple
     * Unique
     * Open
     * Quotes/Praise
@@ -185,8 +185,8 @@ Social will be intermixed heavily throughout:
     * SDRs
   * Whitepaper desc and link!
   * Features
-  * Who What Why Where When How
-  *  Unique
+  * Who What Why Where When How detailed
+  * Unique
   * Streaming
   * Fast vs Big D
   * For All
@@ -206,11 +206,9 @@ Social will be intermixed heavily throughout:
   * Downloads 
   * Get Involve / Contrib - how to help
   * Team
-  * Roadmap
-  * COMMITTERS `/community/committers`
-  * CONTRUBUTORS `/community/contributors`
+  * COMMITTERS list `/community/committers`
+  * CONTRUBUTORS list `/community/contributors`
   * Contrib Guidelines
-  * Contrib Lic.
   * Community CONTENT `/community/content`
   * Build Status
   * Mission Full
@@ -223,14 +221,12 @@ Social will be intermixed heavily throughout:
     * Patents
     * CONTRIButor license `/community/license/contrib`
     * Translations
-  * Contrib Lic
   * Wiki
   * FAQ
   * Mailing LISTS `/community/lists`
-  * Other Xmit / Groups
+  * Other Xmit / Groups / Comms
   * IRC/Chat -CONTACT
   * Codes of CONDUCT `/community/conduct`
-  * Other Comms
 
 #### LATEST
 
