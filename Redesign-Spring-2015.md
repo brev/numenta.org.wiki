@@ -126,9 +126,9 @@ Social will be intermixed heavily throughout:
 
 ### Pages and Sections
 
-> Keys: 
+> Key: 
 
-> **PAGE `/url/`**
+> Page = **PAGE `/url/`**
 
 #### HOME `/`
 
