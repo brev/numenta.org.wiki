@@ -169,6 +169,7 @@ Social will be intermixed heavily throughout:
   * Manuals
   * Code Snipps
   * Wiki
+  * Downloads
   * Bugs, Iss, PR
   * FAQ
   * Lead 2 Theory and Comm
