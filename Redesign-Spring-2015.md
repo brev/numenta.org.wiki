@@ -245,6 +245,7 @@ Social will be intermixed heavily throughout:
 * EVENTS `/events/`
   * EVENTITEMs `/events/*`
   * topics??
+    * Maps + Geo
     * Link to codes of CONDUCT
     * Calendar
     * Meetups
@@ -280,10 +281,6 @@ Social will be intermixed heavily throughout:
 
 1. Design
   1. Prep
-    1. Numenta .ORG vs .COM
-      1. SEO plan?
-      1. Dupe content? FAQs, SEO pages, how to split? Guide.
-    1. Maps/Geo across pages?
     1. -Sync with Matt-
     1. Finish this document (new info hierarchy, etc)
     1. Finish new Sitemap
@@ -296,6 +293,8 @@ Social will be intermixed heavily throughout:
 1. Develop
   1. Develop page XXX
   1. Develop page XXX
+  1. Feedback on Staging site from stakeholders and Iterations
+  1. Feedback on Staging site from Community ?? and Iterations ??
   1. Install Sitemap.xml plugin
   1. Schema.org JSON-LD
   1. RSS Feeds all good?
