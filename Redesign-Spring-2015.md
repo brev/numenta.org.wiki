@@ -126,9 +126,12 @@ Social will be intermixed heavily throughout:
 
 ### Pages and Sections
 
-> Key: 
+> _Key:_
 
 > Page = **PAGE `/url/`**
+
+> Link = TBD
+
 
 #### HOME `/`
 
@@ -281,16 +284,15 @@ Social will be intermixed heavily throughout:
       1. SEO plan?
       1. Dupe content? FAQs, SEO pages, how to split? Guide.
     1. Maps/Geo across pages?
-    1. Strong Calls to Action
+    1. -Sync with Matt-
     1. Finish this document (new info hierarchy, etc)
     1. Finish new Sitemap
-    1. *Create JIRAs!!*
-    1. Sync with Matt
-      1. Jeff involvement?
-        1. Community involvement?
     1. Styleguide!
+    1. **Create JIRAs!!**
+  1. Design page XXX - Strong Calls to Action!!
   1. Design page XXX
-  1. Design page XXX
+  1. Feedback on Designs from stakeholders and Iterations
+  1. Feedback on Designs from Community ?? and Iterations ??
 1. Develop
   1. Develop page XXX
   1. Develop page XXX
