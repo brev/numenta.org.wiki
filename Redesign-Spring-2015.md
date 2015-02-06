@@ -126,6 +126,9 @@ Social will be intermixed heavily throughout:
 
 ### Pages and Sections
 
+Key:
+> PAGE `/url/` 
+
 #### HOME `/`
 
 * Intro: Longer text/etc NuPIC Intro descriptions.  (OWN PAGE?!)
