@@ -30,7 +30,7 @@
 
 * Mobile First
 * Navigation to always include ICON + TEXT pairs
-
+* Serious Accessibilty focus. This is key for a serious open source project.
 
 ## Info Hierarchy
 
@@ -304,3 +304,4 @@ Social will be intermixed heavily throughout:
   1. old /tools/, /docs/ dirs?
   1. Hackathon slides JS update
   1. Validations html, etc.
+  1. Accessibilty audit + Iterations
