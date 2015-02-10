@@ -284,6 +284,7 @@ Social will be intermixed heavily throughout:
 1. Design
   1. Prep
     1. -Sync with Matt-
+    1. Matt recent Hackathon/Event changes merge in
     1. Finish this document (new info hierarchy, etc)
     1. Finish new Sitemap
     1. Styleguide!
