@@ -135,10 +135,6 @@ Social will be intermixed heavily throughout:
 
 ### Pages and Sections
 
-> _Key:_
-
-> Page = **PAGE `/url/`**
-
 
 #### HOME `/`
 
