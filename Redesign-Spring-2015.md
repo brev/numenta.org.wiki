@@ -232,17 +232,17 @@ Social will be intermixed heavily throughout:
   * Contact: Mailing Lists, Other Xmit / Groups / Comms - IRC/Chat
 * Roadmap / Next
 * Overview/Link: COMMUNITY:CONTENT `/community/content`
-* Link: Codes of CONDUCT `/community/conduct`
-  * link to Hackathons etc
 * LICENSE `/community/license`
   * Open Source desc
   * Dual-License and other
   * Patents
   * CONTRIButor license `/community/license/contrib` - link back to contrib guidelines
   * Translations
+* Link: Codes of CONDUCT `/community/conduct`
+  * link to Hackathons etc
 * Link: Wiki
 * Link: FAQ
-* Link to DOCS: Build, Test, Mod
+* Link to DOCS
 
 #### LATEST
 
@@ -251,16 +251,19 @@ Social will be intermixed heavily throughout:
 * NEWS `/news/`
   * NEWSITEMs `/news/*`
 * EVENTS `/events/`
-  * EVENTITEMs `/events/*`
-  * topics??
-    * Maps + Geo
-    * Link to codes of CONDUCT
+  * Non-detail-page events:
     * Calendar
-    * Meetups
-    * Sprint Plan
-    * Open Office Hr
-    * HACKathons `/events/hack/*` ??
-    * SON seasons of nupic `/events/son/*` ??
+    * Sprint Plan or Development Progress Review (every other week)
+    * Open Office Hr (1x month)
+  * EVENTITEMs `/events/*`
+    * Types (how to relate to NEWS and BLOGs?) ???
+      * HACKathons (2x year)
+      * SON seasons of nupic (1x year?)
+      * Meetups (hackathon, random, every 2 or 3 months)
+      * other / etc.
+    * Pages should contain:
+      * Maps + Geo
+      * Link to codes of CONDUCT
 * MEDIA `/media/`
   * MEDIAITEMs `/media/*`
 
