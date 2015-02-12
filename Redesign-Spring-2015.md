@@ -49,6 +49,7 @@ Social will be intermixed heavily throughout:
 * Placed at top of HOME page: 
   * Flash introduction to NuPIC. 
     * The lightspeed Who, What, When, Where, Why and How of NuPIC.
+    * Further features and info.
     * Further guidance to: Start, Docs, Theory, Community, and Latest 
 
 ### 2 Start  
