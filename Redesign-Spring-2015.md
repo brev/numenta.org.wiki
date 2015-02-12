@@ -258,9 +258,8 @@ Social will be intermixed heavily throughout:
   * EVENTITEMs `/events/*`
     * Types (how to relate to NEWS and BLOGs?) ???
       * HACKathons (2x year)
-      * SON seasons of nupic (1x year?)
       * Meetups (hackathon, random, every 2 or 3 months)
-      * other / etc.
+      * other (SON) / etc.
     * Pages should contain:
       * Maps + Geo
       * Link to codes of CONDUCT
