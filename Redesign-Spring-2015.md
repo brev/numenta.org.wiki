@@ -23,6 +23,8 @@
   
 * No backend technology changes required.
 * Frontend technologies to be slightly modernized.
+  * Will probably go with what I have working for http://numenta.com, with a few more improvements:
+    * CSS: Try [BEM](http://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/)
 * Support a wide variety of clients! This is key for a serious open source project.
   * This means old/crazy browsers should be able to navigate the meat of the site easily.
 
@@ -40,17 +42,22 @@ Social will be intermixed heavily throughout:
 
 ### 1 Intro
 
-* Flash introduction to NuPIC. 
-* Placed on header of every page. 
-* Further intro details at top of HOME page. 
-* The lightspeed Who, What, When, Where, Why and How of NuPIC.
+* Basics in Header:
+  * Logo
+  * "NuPIC"
+  * "Numenta Platform for Intelligent Computing"
+* Placed at top of HOME page: 
+  * Flash introduction to NuPIC. 
+    * The lightspeed Who, What, When, Where, Why and How of NuPIC.
+    * Further guidance to: Start, Docs, Theory, Community, and Latest 
 
 ### 2 Start  
 
 * Getting started with NuPIC. 
-* This will be the main content at top of HOME page. 
+* This will be near the top of HOME page. 
 * Help visitor Install and Run NuPIC, quick and easy.
 * Link to Docs, Theory, and Community content (below).
+* Need to handle cross-platform instructions.
 
 ### 3 Docs
 
@@ -77,10 +84,10 @@ Social will be intermixed heavily throughout:
 ### 6 Latest
 
 * Latest updates about NuPIC, Theory, and Community. 
-* Blogs
-* News
-* Events
-* Media
+  * Blogs
+  * News
+  * Events
+  * Media
 
 
 ## Site Structure
@@ -93,7 +100,6 @@ Social will be intermixed heavily throughout:
   * Logo (link to HOME)
   * "NuPIC" Title
   * "Numenta Platform for Machine Intelligence"
-  * Flash short text NuPIC Intro description.
 * Search
 * Nav Links:
   * Start
@@ -104,6 +110,7 @@ Social will be intermixed heavily throughout:
 * Other Links:
   * Help
   * FAQ
+* Breadcrumb Trail when in sub-pages
 
 #### Footer
 
@@ -132,35 +139,35 @@ Social will be intermixed heavily throughout:
 
 > Page = **PAGE `/url/`**
 
-> Link = TBD
-
 
 #### HOME `/`
 
-* Intro: Longer text/etc NuPIC Intro descriptions.  (OWN PAGE?!)
-  * Topics??
-    * (Could put some at top, and some at bottom before footer?)
-    * Features
-    * Mission
-    * Brain/Neuro
+* Welcome! Intro: 
+  * Flash short text description:
+    * "NuPIC is an open source platform and community for true Machine Intelligence. NuPIC learns patterns, predicts values, and detects anomalies found in streams of data. Based on biological principles of the brain, NuPIC models data in the same manner as the human neocortex."
+      * Open For All - LICENSE:OpenSource
+      * community - Link to: COMMUNITY
+      * patterns/anoms - Link to: START or DOCS
+      * Brain/Neuro - link to THEORY
+  * Longer or other text/etc NuPIC descriptions:
     * Who What Why Where How simple
+    * Features
     * Unique
-    * Open
     * Quotes/Praise
-    * For All
-    * What’s next
-* Start - Get started! Install and run. (OWN PAGE?!)
-  * Topics??
-    * Pre/Req
-    * pip/Install
-    * Downloads link
-    * Run
-    * Repos/Src  
-    * src D/L
-    * Build
-    * Test
-    * Simple Mod
-    * Lead 2 Docs and FAQ
+  * Small Nav restate links:
+    * "Next, get STARTed! Then, DOCS, THEORY, COMMUNITY or LATEST for funs!"
+* Start - Get started! Install and run.
+  * Pre/Req
+  * Link to DOWNLOADS page
+    * or, Link to DOCS:Repos/Src and DOCS:Build  
+  * Widget to switch Instructions between target Platforms
+    * Notes:
+      * JS to auto-detect browser situation and auto-display best guess
+    * Details:
+      * pip/Install, etc.
+      * Run Examples
+      * Run Tests
+        * Lead 2 DOCS:Build and FAQ
 * Docs
 * Theory
 * Community
@@ -170,6 +177,11 @@ Social will be intermixed heavily throughout:
 
 * Index
 * sub-pages `/docs/*`
+  * Repos/Src
+    * Link back to DOWNLOADS and START
+  * Build
+  * Test
+  * Simple Mod
   * Examples
   * Tutorials
   * Guides
@@ -211,32 +223,30 @@ Social will be intermixed heavily throughout:
 #### COMMUNITY `/community/`
 
 * Index
-* sub-pages `/community/*`
-  * GET STARTED link
-  * Downloads 
-  * Get Involve / Contrib - how to help
-  * Team
-  * COMMITTERS list `/community/committers`
-  * CONTRUBUTORS list `/community/contributors`
-  * Contrib Guidelines
-  * Community CONTENT `/community/content`
+* Mission
+* Get Involve / Contrib - how to help / Contrib Guidelines
+  * link to contrib license
+* Project
   * Build Status
-  * Mission Full
-  * Roadmap / Next
   * Repos/Src
-  * Build, Test, Mod
   * Bugs, Iss, PR
-  * LICENSES `/community/license`
-    * Licenses
-    * Patents
-    * CONTRIButor license `/community/license/contrib`
-    * Translations
-  * Wiki
-  * FAQ
-  * Mailing LISTS `/community/lists`
-  * Other Xmit / Groups / Comms
-  * IRC/Chat -CONTACT
-  * Codes of CONDUCT `/community/conduct`
+* Team
+  * Committers list
+  * Contributors list
+  * Contact: Mailing Lists, Other Xmit / Groups / Comms - IRC/Chat
+* Roadmap / Next
+* Overview/Link: COMMUNITY:CONTENT `/community/content`
+* Link: Codes of CONDUCT `/community/conduct`
+  * link to Hackathons etc
+* LICENSE `/community/license`
+  * Open Source desc
+  * Dual-License and other
+  * Patents
+  * CONTRIButor license `/community/license/contrib` - link back to contrib guidelines
+  * Translations
+* Link: Wiki
+* Link: FAQ
+* Link to DOCS: Build, Test, Mod
 
 #### LATEST
 
