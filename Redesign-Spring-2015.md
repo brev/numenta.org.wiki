@@ -306,7 +306,7 @@ Social will be intermixed heavily throughout:
     1. **DONE** Finish this document (new info hierarchy, etc)
     1. Finish new Sitemap
     1. Feedback on Designs from stakeholders and Iterations
-    1. Create JIRAs!!
+    1. Create GitHubIssues!
   1. Quick Styleguide
   1. Design: Header, Homepage, Footer - Mobile First, Strong Calls to Action!!
   1. Design: page XXX
