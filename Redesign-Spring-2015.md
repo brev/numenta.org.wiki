@@ -1,4 +1,6 @@
 **WIP !!!**
+Todo:
+* Big email list signup call!
 
 # Numenta.org Redux Spring 2015
 
@@ -31,7 +33,10 @@
 * Mobile First
 * Navigation to always include ICON + TEXT pairs
 * Serious Accessibilty focus. This is key for a serious open source project.
-
+* Inspiration:
+  * [Cap'N Proto](https://capnproto.org/)
+  * [Kubernetes](http://kubernetes.io/)
+  * [Taiga](https://taiga.io/)
 
 # Info Hierarchy
 
@@ -143,7 +148,7 @@ Social will be intermixed heavily throughout:
 * Welcome! Intro: 
   * Flash short text description:
     * "NuPIC is an open source platform and community for true Machine Intelligence. NuPIC learns patterns, predicts values, and detects anomalies found in streams of data. Based on biological principles of the brain, NuPIC models data in the same manner as the human neocortex."
-      * Open For All - LICENSE:OpenSource
+      * Open For All and Free - LICENSE:OpenSource
       * community - Link to: COMMUNITY
       * patterns/anoms - Link to: START or DOCS
       * Brain/Neuro - link to THEORY
