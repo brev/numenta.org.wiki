@@ -12,6 +12,8 @@ _Table of Contents:_
   1. [Navigation](Redesign-Spring-2015/#navigation)
   1. [Pages and Sections](Redesign-Spring-2015/#pages-and-sections)
 1. [Effort](Redesign-Spring-2015/#effort)
+  1. [Design](Redesign-Spring-2015/#design)
+  1. [Develop](Redesign-Spring-2015/#develop)
 
 ### Previous Site
 
@@ -308,7 +310,7 @@ Social will be intermixed heavily throughout:
 
 # Effort
 
-1. Design
+### Design
   1. Prep
     1. **DONE** Sync with Matt
     1. **DONE** Finish this document (new info hierarchy, etc)
@@ -322,7 +324,8 @@ Social will be intermixed heavily throughout:
   1. ... TBD
   1. Feedback on Designs from stakeholders and Iterations
   1. Feedback on Designs from Community ?? and Iterations ??
-1. Develop
+
+### Develop
   1. High Priority
     1. Develop: Fork and Extract code skeleton from old site to start with. Test suite. Build. etc.
       1. old /tools/, /docs/ dirs?
