@@ -1,6 +1,6 @@
 # Numenta.org Redux Spring 2015
 
-Table of Contents:
+_Table of Contents:_
 
 1. [Top](Redesign-Spring-2015/#numentaorg-redux-spring-2015)
   1. [Previous Site](Redesign-Spring-2015/#previous-site)
