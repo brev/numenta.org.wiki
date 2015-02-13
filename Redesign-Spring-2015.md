@@ -228,6 +228,7 @@ Social will be intermixed heavily throughout:
   * link to contrib license
 * Project
   * Build Status
+    * And link/relate to DOWNLOAD:Stats
   * Repos/Src
   * Bugs, Iss, PR
 * Team
@@ -273,15 +274,16 @@ Social will be intermixed heavily throughout:
 #### Other
 
 * DOWNLOAD `/download`
-  * Versions
-  * Platforms
-  * Binaries/Fmts
-  * Packages
-  * Stable/Devel
-  * Latest
-  * Stats
-  * Notes
-  * Checksums
+  * JS Autodetect and move best option to top!
+    * ??? How to order/nav ???
+      * Versions: 0.2 (Latest!), 0.1, 0.0a, etc.
+        * Stable vs Devel
+        * Release notes
+      * Platforms: Mac, Windows, Linux (and sub-flavors??)
+      * Pkgs/Formats: tgz, zip, pip, yum, brew, etc.
+        * Checksums and instructions ?
+  * Stats? Download/Install/Usage/etc
+    * Link/Relate to COMMUNITY:BuildStatus ?
   * PORTS `/download/ports`
 * SEARCH results `/search`
 * FAQ `/faq`
