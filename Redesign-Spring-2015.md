@@ -169,7 +169,7 @@ Social will be intermixed heavily throughout:
     * Notes:
       * JS to auto-detect browser situation and auto-display best guess
     * Details:
-      * pip/Install, etc.
+      * pip/Install, Docker, etc.
       * Run Examples
       * Run Tests
         * Lead 2 DOCS:Build and FAQ
@@ -292,7 +292,7 @@ Social will be intermixed heavily throughout:
     * https://owncloud.org/install/
   * JS Autodetect and move best option to top!
   * **1=** Platforms: Mac, Windows, Linux (and sub-flavors??)
-    * Bins download: Pkgs/Formats: tgz, zip, pip, yum, brew, etc.
+    * Bins download: Pkgs/Formats: tgz, zip, pip, yum, brew, Docker, etc.
       * Checksums and instructions ?
     * Source download
   * **2=** Versions: 0.2 (Latest!), 0.1, 0.0a, etc.
