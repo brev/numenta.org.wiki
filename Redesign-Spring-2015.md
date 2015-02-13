@@ -1,6 +1,4 @@
 **WIP !!!**
-Todo:
-* Big email list signup call!
 
 # Numenta.org Redux Spring 2015
 
@@ -175,10 +173,11 @@ Social will be intermixed heavily throughout:
       * Run Examples
       * Run Tests
         * Lead 2 DOCS:Build and FAQ
-* Docs `/#docs`
-* Theory `/#theory`
-* Community `/#community`
-* Latest `/#latest`
+* Docs `/#docs` - lead+link into DOCS page/sections
+* Theory `/#theory` - lead+link into THEORY page/sections
+* Community `/#community` - lead+link into COMMUNITY page/sections
+  * Mailing List signup block?
+* Latest `/#latest` - lead+link into Blogs, News, etc.
 
 #### DOCS `/docs/`
 
