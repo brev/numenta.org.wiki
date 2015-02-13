@@ -2,6 +2,9 @@
 
 # Numenta.org Redux Spring 2015
 
+**Goals**:
+* 
+* To be the best Open Source project/community website in existence.
 
 ## Context
 
