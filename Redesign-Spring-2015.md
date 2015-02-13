@@ -9,6 +9,8 @@ Table of Contents:
   1. [Design](Redesign-Spring-2015/#design)
 1. [Info Hierarchy](Redesign-Spring-2015/#info-hierarchy)
 1. [Site Structure](Redesign-Spring-2015/#site-structure)
+  1. [Navigation](Redesign-Spring-2015/#navigation)
+  1. [Pages and Sections](Redesign-Spring-2015/#pages-and-sections)
 1. [Effort](Redesign-Spring-2015/#effort)
 
 ### Previous Site
