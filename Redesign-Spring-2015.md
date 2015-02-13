@@ -1,6 +1,6 @@
 # Table of Contents
 
-1. [TOC](Redesign-Spring-2015/)
+1. [Top](Redesign-Spring-2015/)
 1. [Overview](Redesign-Spring-2015/#overview)
   1. [Previous Site](Redesign-Spring-2015/#previous-site)
   1. [Visitor Aspects](Redesign-Spring-2015/#visitor-aspects)
