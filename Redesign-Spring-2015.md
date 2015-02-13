@@ -247,7 +247,7 @@ Social will be intermixed heavily throughout:
   * Groups
   * Meetups
   * Other Contact methods, etc.
-  * Links to FAQ, other Help methods
+  * Links: to FAQ, DOCS, START, other Help methods, etc.
 * Roadmap / What's Next `/community/#roadmap`
 * Overview/Link: COMMUNITY:CONTENT `/community/content/`
 * LICENSE `/community/license/` 
