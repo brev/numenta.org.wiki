@@ -134,6 +134,8 @@ Social will be intermixed heavily throughout:
 
 ### Pages and Sections
 
+*If any of the non-page Sections below become too complex, they'll be given their own subpage instead.*
+
 #### HOME `/`
 
 * Welcome! Intro: 
