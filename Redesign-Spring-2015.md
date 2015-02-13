@@ -1,10 +1,11 @@
 # Numenta.org Redux Spring 2015
 
 Table of Contents:
-1. [Home]()
+
+1. [Home](./#numentaorg-redux-spring-2015)
 1. [Info Hierarchy]()
 1. [Site Structure]()
-1. [Effort](#effort)
+1. [Effort](./#effort)
 
 ### Previous Site
 
