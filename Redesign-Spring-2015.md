@@ -283,13 +283,14 @@ Social will be intermixed heavily throughout:
 
 * DOWNLOAD `/download/`
   * JS Autodetect and move best option to top!
-    * Versions: 0.2 (Latest!), 0.1, 0.0a, etc.  (HOW TO ORDER and NAV???)
+    * **HOW TO ORDER and NAV???** chicken and egg, done both ways
+    * Versions: 0.2 (Latest!), 0.1, 0.0a, etc.
       * Stable vs Devel
       * Release notes
-      * Platforms: Mac, Windows, Linux (and sub-flavors??)
-        * Bins download: Pkgs/Formats: tgz, zip, pip, yum, brew, etc.
-          * Checksums and instructions ?
-        * Source download
+    * Platforms: Mac, Windows, Linux (and sub-flavors??)
+      * Bins download: Pkgs/Formats: tgz, zip, pip, yum, brew, etc.
+        * Checksums and instructions ?
+      * Source download
   * Stats? Download/Install/Usage/etc
     * Link/Relate to COMMUNITY:BuildStatus ?
   * PORTS `/download/ports/`
