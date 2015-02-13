@@ -115,7 +115,7 @@ Social will be intermixed heavily throughout:
   * Community
   * Latest
 * Other Links:
-  * Help
+  * Help: Link to COMMUNITY:Contact
   * FAQ
 * Breadcrumb Trail when in sub-pages
 
@@ -133,7 +133,7 @@ Social will be intermixed heavily throughout:
   * Community
   * Latest
 * Other Links:
-  * Help
+  * Help: Link to COMMUNITY:Contact
   * FAQ
   * Privacy Policy
   * Terms of Usage
@@ -241,12 +241,13 @@ Social will be intermixed heavily throughout:
 * Team `/community/#team`
   * Committers list
   * Contributors list
-* Contact `/community/#contact`
+* Contact `/community/#contact` (aka Help!)
   * Mailing Lists
   * IRC/Chat
   * Groups
   * Meetups
-  * Other methods, etc.
+  * Other Contact methods, etc.
+  * Links to FAQ, other Help methods
 * Roadmap / What's Next `/community/#roadmap`
 * Overview/Link: COMMUNITY:CONTENT `/community/content/`
 * LICENSE `/community/license/` 
@@ -302,7 +303,6 @@ Social will be intermixed heavily throughout:
   * PORTS `/download/ports/`
 * SEARCH results `/search/`
 * FAQ `/faq/`
-* HELP `/help/`
 * PRIVACY policy `/community/license/privacy/`
 * TERMS of usage `/community/license/terms/`
 * SITEMAP `/sitemap/`
