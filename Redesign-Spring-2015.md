@@ -320,6 +320,8 @@ Social will be intermixed heavily throughout:
 
 1. Prep
   1. **DONE** Sync with Matt
+  1. **DONE** Brev familiarize with old site: Sitemap, Traffic, Analytics, etc.
+  1. **DONE** Initial explorations on visual design (other cool sites), fonts, etc.
   1. **DONE** Finish this document (new info hierarchy, etc)
   1. Finish new Sitemap
   1. Feedback on Designs from stakeholders and Iterations
