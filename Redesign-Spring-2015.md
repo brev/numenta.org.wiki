@@ -286,8 +286,8 @@ Social will be intermixed heavily throughout:
 * SEARCH results `/search`
 * FAQ `/faq`
 * HELP `/help`
-* PRIVACY policy `/privacy` legal sub?
-* TERMS of usage `/terms` legal sub?
+* PRIVACY policy `/community/license/privacy`
+* TERMS of usage `/community/license/terms`
 * SITEMAP `/sitemap`
 
 
