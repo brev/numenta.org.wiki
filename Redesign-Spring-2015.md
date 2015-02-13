@@ -1,5 +1,11 @@
 # Numenta.org Redux Spring 2015
 
+Table of Contents:
+1. [Home]()
+1. [Info Hierarchy]()
+1. [Site Structure]()
+1. [Effort](#effort)
+
 ### Previous Site
 
 * [Previous Design and Content](https://web.archive.org/web/20150124095826/http://numenta.org/)
@@ -35,6 +41,7 @@
   * [Couchbase](http://www.couchbase.com/)
   * [Kubernetes](http://kubernetes.io/)
   * [Taiga](https://taiga.io/)
+
 
 # Info Hierarchy
 
