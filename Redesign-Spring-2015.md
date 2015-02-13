@@ -1,5 +1,3 @@
-**WIP !!!**
-
 # Numenta.org Redux Spring 2015
 
 ### Previous Site
