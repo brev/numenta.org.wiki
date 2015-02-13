@@ -36,6 +36,7 @@ Todo:
 * Inspiration:
   * [Cap'N Proto](https://capnproto.org/)
   * [Ansible](http://www.ansible.com/)
+  * [Couchbase](http://www.couchbase.com/)
   * [Kubernetes](http://kubernetes.io/)
   * [Taiga](https://taiga.io/)
 
@@ -284,7 +285,8 @@ Social will be intermixed heavily throughout:
 
 * DOWNLOAD `/download/`
   * design ideas
-    * https://www.google.com/chrome/browser/desktop/index.html - more of an upsell page, with link to modal download selector.
+    * http://www.couchbase.com/nosql-databases/downloads
+    * https://www.google.com/chrome/browser/desktop/index.html - more of an upsell page, with link to modal download selector. simple/modern = 1 big button, version detailed inside, link to others.
     * http://www.videolan.org/vlc/index.html
     * https://owncloud.org/install/
   * JS Autodetect and move best option to top!
