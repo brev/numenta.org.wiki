@@ -2,10 +2,10 @@
 
 Table of Contents:
 
-1. [Home](./#numentaorg-redux-spring-2015)
-1. [Info Hierarchy]()
-1. [Site Structure]()
-1. [Effort](./#effort)
+1. [Home](Redesign-Spring-2015/#numentaorg-redux-spring-2015)
+1. [Info Hierarchy](Redesign-Spring-2015/)
+1. [Site Structure](Redesign-Spring-2015/)
+1. [Effort](Redesign-Spring-2015//#effort)
 
 ### Previous Site
 
