@@ -162,7 +162,7 @@ Social will be intermixed heavily throughout:
     * "Next, get STARTed! Then, DOCS, THEORY, COMMUNITY or LATEST for funs!"
 * Start - Get started! Install and run. `/#start`
   * Pre/Req
-  * Link to DOWNLOADS page
+  * Link to DOWNLOADS page   ("Download NuPIC 0.1")
     * or, Link to DOCS:Repos/Src and DOCS:Build  
   * Widget to switch Instructions between target Platforms
     * Notes:
