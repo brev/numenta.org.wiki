@@ -297,11 +297,13 @@ Social will be intermixed heavily throughout:
     1. **DONE** Sync with Matt
     1. **DONE** Finish this document (new info hierarchy, etc)
     1. Finish new Sitemap
-    1. **Create JIRAs!!**
-  1. Styleguide
+    1. Feedback on Designs from stakeholders and Iterations
+    1. Create JIRAs!!
+  1. Quick Styleguide
   1. Design: Header, Homepage, Footer - Mobile First, Strong Calls to Action!!
-  1. Design page XXX
-  1. Design page XXX
+  1. Design: page XXX
+  1. Design: page XXX
+  1. ... TBD
   1. Feedback on Designs from stakeholders and Iterations
   1. Feedback on Designs from Community ?? and Iterations ??
 1. Develop
@@ -310,8 +312,9 @@ Social will be intermixed heavily throughout:
       1. old /tools/, /docs/ dirs?
     1. URL Rewrites (old sitemap => new sitemap)
     1. Develop: Header, Homepage, Footer - Mobile First
-    1. Develop page XXX
-    1. Develop page XXX
+    1. Develop: page XXX
+    1. Develop: page XXX
+    1. ... TBD
     1. Develop: Tests as we go along
     1. Develop: Transition old site content to new site!
     1. Feedback on Staging site from stakeholders and Iterations
