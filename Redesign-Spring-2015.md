@@ -181,51 +181,37 @@ Social will be intermixed heavily throughout:
 
 #### DOCS `/docs/`
 
-* Index
-* sub-pages `/docs/*`
-  * Repos/Src
-    * Link back to DOWNLOADS and START
-  * Build
-    * need help? COMMUNITY link. (do this elsewhere too)
-  * Test
-  * Simple Mod
-  * Examples
-  * Tutorials
-  * Guides
-  * Docs
-  * API
-  * Manuals
-  * Code Snipps
-  * Wiki
-  * Downloads
-  * Bugs, Iss, PR
-  * FAQ
-  * Lead 2 Theory and Comm
+* Hero
+  * Link back to START, DOWNLOADS
+* Tutorials/Examples `/docs/#examples`
+* Build `/docs/#build`
+  * Repos/Src ???
+  * help link: COMMUNITY
+* Test `/docs/#test`
+* Guides/Manuals/Code Snippets `/docs/#guides`
+* APIs/Reference `/docs/#reference`
+* Wiki
+* FAQ link
+* Link to THEORY and COMMUNITY
 
 #### THEORY `/theory/`
 
-* Index
-* sub-pages `/theory/*` or SEO pages? `/*`
-  * NuPIC
-  * Brain/Neuro
-  * HTM
-    * Hero
-    * Online Learning
-    * SDRs
-  * Whitepaper desc and link!
-  * Features
+* Hero
+* NuPIC `/theory/#nupic`
   * Who What Why Where When How detailed
-  * Unique
-  * Streaming
-  * Fast vs Big D
-  * For All
-  * Open
-  * Quotes/Praise
-  * What’s next
-  * Licenses
-  * Wiki
-  * FAQ
-  * Lead 2 Community
+  * Expanded Feature Lists? 
+    * Unique, Streaming, Fast vs Big Data, For All, Open Source
+* Neuro/Brains `/theory/#neuro`
+* HTM `/theory/#htm`
+  * Online Learning
+  * SDRs
+* Quotes/Praise
+* Whitepaper `/theory/#whitepaper`
+* Link to COMMUNITY:RoadMap
+* Link to COMMUNITY:Licenses
+* Wiki
+* FAQ
+* Lead 2 COMMUNITY
 
 #### COMMUNITY `/community/`
 
