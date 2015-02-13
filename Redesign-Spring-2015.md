@@ -196,10 +196,10 @@ Social will be intermixed heavily throughout:
 #### DOCS `/docs/`
 
 * Hero
-  * Link back to START, DOWNLOADS
+  * Link back to START, DOWNLOADS, 
 * Tutorials/Examples `/docs/#examples`
 * Build `/docs/#build`
-  * Repos/Src ???
+  * Repos/Src link-or-share with COMMUNITY:Project
   * help link: COMMUNITY:Contact
 * Test `/docs/#test`
 * Guides/Manuals/Code Snippets `/docs/#guides`
@@ -214,7 +214,7 @@ Social will be intermixed heavily throughout:
 * Hero
 * NuPIC `/theory/#nupic`
   * Who What Why Where When How detailed
-  * Expanded Feature Lists? 
+  * Expanded Feature Lists? Elucidate short homepage nuggets.
     * Unique, Streaming, Fast vs Big Data, For All, Open Source
 * Neuro/Brains `/theory/#neuro`
 * HTM `/theory/#htm`
@@ -253,14 +253,14 @@ Social will be intermixed heavily throughout:
   * Links: to FAQ, DOCS, START, other Help methods, etc.
 * Roadmap / What's Next `/community/#roadmap`
 * Overview/Link: COMMUNITY:CONTENT `/community/content/`
+* Link: Codes of CONDUCT `/community/conduct/`
+  * link to Hackathons etc
 * LICENSE `/community/license/` 
   * Open Source desc
   * Dual-License and other
   * Patents
   * CONTRIButor license `/community/license/contrib/` - link back to contrib guidelines
   * Translations
-* Link: Codes of CONDUCT `/community/conduct/`
-  * link to Hackathons etc
 * Link: Wiki, FAQ, DOCS
 
 #### LATEST
@@ -301,6 +301,7 @@ Social will be intermixed heavily throughout:
   * **2=** Versions: 0.2 (Latest!), 0.1, 0.0a, etc.
     * Stable vs Devel
     * Release notes
+  * What's next after Downloading? link: START, DOCS
   * Stats? Download/Install/Usage/etc
     * Link/Relate to COMMUNITY:BuildStatus ?
   * PORTS `/download/ports/`
