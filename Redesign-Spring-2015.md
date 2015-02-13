@@ -200,12 +200,13 @@ Social will be intermixed heavily throughout:
 * Tutorials/Examples `/docs/#examples`
 * Build `/docs/#build`
   * Repos/Src ???
-  * help link: COMMUNITY
+  * help link: COMMUNITY:Contact
 * Test `/docs/#test`
 * Guides/Manuals/Code Snippets `/docs/#guides`
 * APIs/Reference `/docs/#reference`
 * Wiki
 * FAQ link
+* Help link > COMMUNITY:Contact
 * Link to THEORY and COMMUNITY
 
 #### THEORY `/theory/`
@@ -220,9 +221,10 @@ Social will be intermixed heavily throughout:
   * Online Learning
   * SDRs
 * Quotes/Praise
+* @ Theory Mailing List signup bar
 * Whitepaper `/theory/#whitepaper`
-* Link to COMMUNITY:RoadMap
-* Link to COMMUNITY:Licenses
+* Intro+link to COMMUNITY:RoadMap
+* Intro+Link to COMMUNITY:Licenses
 * Wiki
 * FAQ
 * Lead 2 COMMUNITY
@@ -239,6 +241,7 @@ Social will be intermixed heavily throughout:
   * Repos/Src
   * Bugs, Iss, PR
 * Team `/community/#team`
+  * Major Bios
   * Committers list
   * Contributors list
 * Contact `/community/#contact` (aka Help!)
