@@ -289,8 +289,9 @@ Social will be intermixed heavily throughout:
             * Stable vs Devel
             * Release notes
           * Platforms: Mac, Windows, Linux (and sub-flavors??)
-            * Pkgs/Formats: tgz, zip, pip, yum, brew, etc.
+            * Bins download: Pkgs/Formats: tgz, zip, pip, yum, brew, etc.
               * Checksums and instructions ?
+            * Source download
   * Stats? Download/Install/Usage/etc
     * Link/Relate to COMMUNITY:BuildStatus ?
   * PORTS `/download/ports/`
