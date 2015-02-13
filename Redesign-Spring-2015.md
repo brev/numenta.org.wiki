@@ -6,7 +6,7 @@ _Table of Contents:_
   1. [Previous Site](Redesign-Spring-2015/#previous-site)
   1. [Visitor Aspects](Redesign-Spring-2015/#visitor-aspects)
   1. [Technology](Redesign-Spring-2015/#technology)
-  1. [Design](Redesign-Spring-2015/#design)
+  1. [Visual Design](Redesign-Spring-2015/#visual-design)
 1. [Info Hierarchy](Redesign-Spring-2015/#info-hierarchy)
 1. [Site Structure](Redesign-Spring-2015/#site-structure)
   1. [Navigation](Redesign-Spring-2015/#navigation)
@@ -39,7 +39,7 @@ _Table of Contents:_
 * Support a wide variety of clients! This is key for a serious open source project.
   * This means old/crazy browsers should be able to navigate the meat of the site easily.
 
-### Design
+### Visual Design
 
 * Mobile First
 * Navigation to always include ICON + TEXT pairs
