@@ -99,7 +99,7 @@ Social will be intermixed heavily throughout:
 
 ## Navigation
 
-### Header `/blah`
+#### Header
 
 * Brand
   * Logo (link to HOME)
@@ -118,7 +118,7 @@ Social will be intermixed heavily throughout:
   * FAQ
 * Breadcrumb Trail when in sub-pages
 
-### Footer
+#### Footer
 
 * Social Links
 * About Numenta
