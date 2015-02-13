@@ -145,7 +145,7 @@ Social will be intermixed heavily throughout:
 
 #### HOME `/`
 
-* Welcome! Intro: 
+* Welcome! Intro Hero: 
   * Flash short text description:
     * "NuPIC is an open source platform and community for true Machine Intelligence. NuPIC learns patterns, predicts values, and detects anomalies found in streams of data. Based on biological principles of the brain, NuPIC models data in the same manner as the human neocortex."
       * Open For All and Free - LICENSE:OpenSource
@@ -160,7 +160,7 @@ Social will be intermixed heavily throughout:
     * Quotes/Praise
   * Small Nav restate links:
     * "Next, get STARTed! Then, DOCS, THEORY, COMMUNITY or LATEST for funs!"
-* Start - Get started! Install and run.
+* Start - Get started! Install and run. `/#start`
   * Pre/Req
   * Link to DOWNLOADS page
     * or, Link to DOCS:Repos/Src and DOCS:Build  
@@ -172,10 +172,10 @@ Social will be intermixed heavily throughout:
       * Run Examples
       * Run Tests
         * Lead 2 DOCS:Build and FAQ
-* Docs
-* Theory
-* Community
-* Latest
+* Docs `/#docs`
+* Theory `/#theory`
+* Community `/#community`
+* Latest `/#latest`
 
 #### DOCS `/docs/`
 
@@ -227,32 +227,35 @@ Social will be intermixed heavily throughout:
 
 #### COMMUNITY `/community/`
 
-* Index
-* Mission
-* Get Involve / Contrib - how to help / Contrib Guidelines
+* Hero
+* Mission `/community/#mission
+* Get Involve / Contrib - how to help / Contrib Guidelines `/community/#contrib`
   * link to contrib license
-* Project
+* Project `/community/#project`
   * Build Status
     * And link/relate to DOWNLOAD:Stats
   * Repos/Src
   * Bugs, Iss, PR
-* Team
+* Team `/community/#team`
   * Committers list
   * Contributors list
-  * Contact: Mailing Lists, Other Xmit / Groups / Comms - IRC/Chat
-* Roadmap / Next
-* Overview/Link: COMMUNITY:CONTENT `/community/content`
-* LICENSE `/community/license`
+* Contact `/community/#contact`
+  * Mailing Lists
+  * IRC/Chat
+  * Groups
+  * Meetups
+  * Other methods, etc.
+* Roadmap / What's Next `/community/#roadmap`
+* Overview/Link: COMMUNITY:CONTENT `/community/content/`
+* LICENSE `/community/license/` 
   * Open Source desc
   * Dual-License and other
   * Patents
-  * CONTRIButor license `/community/license/contrib` - link back to contrib guidelines
+  * CONTRIButor license `/community/license/contrib/` - link back to contrib guidelines
   * Translations
-* Link: Codes of CONDUCT `/community/conduct`
+* Link: Codes of CONDUCT `/community/conduct/`
   * link to Hackathons etc
-* Link: Wiki
-* Link: FAQ
-* Link to DOCS
+* Link: Wiki, FAQ, DOCS
 
 #### LATEST
 
@@ -278,7 +281,7 @@ Social will be intermixed heavily throughout:
 
 #### Other
 
-* DOWNLOAD `/download`
+* DOWNLOAD `/download/`
   * JS Autodetect and move best option to top!
     * ??? How to order/nav ???
       * Versions: 0.2 (Latest!), 0.1, 0.0a, etc.
@@ -289,13 +292,13 @@ Social will be intermixed heavily throughout:
         * Checksums and instructions ?
   * Stats? Download/Install/Usage/etc
     * Link/Relate to COMMUNITY:BuildStatus ?
-  * PORTS `/download/ports`
-* SEARCH results `/search`
-* FAQ `/faq`
-* HELP `/help`
-* PRIVACY policy `/community/license/privacy`
-* TERMS of usage `/community/license/terms`
-* SITEMAP `/sitemap`
+  * PORTS `/download/ports/`
+* SEARCH results `/search/`
+* FAQ `/faq/`
+* HELP `/help/`
+* PRIVACY policy `/community/license/privacy/`
+* TERMS of usage `/community/license/terms/`
+* SITEMAP `/sitemap/`
 
 
 # Effort
