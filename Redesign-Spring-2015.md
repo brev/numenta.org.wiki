@@ -35,6 +35,7 @@ Todo:
 * Serious Accessibilty focus. This is key for a serious open source project.
 * Inspiration:
   * [Cap'N Proto](https://capnproto.org/)
+  * [Ansible](http://www.ansible.com/)
   * [Kubernetes](http://kubernetes.io/)
   * [Taiga](https://taiga.io/)
 
