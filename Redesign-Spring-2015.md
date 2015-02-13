@@ -1,6 +1,6 @@
 # Table of Contents
 
-1. [Top](Redesign-Spring-2015/#table-of-contents)
+1. [Top](Redesign-Spring-2015/)
   1. [Previous Site](Redesign-Spring-2015/#previous-site)
   1. [Visitor Aspects](Redesign-Spring-2015/#visitor-aspects)
   1. [Technology](Redesign-Spring-2015/#technology)
