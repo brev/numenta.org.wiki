@@ -21,7 +21,8 @@
 * No backend technology changes required.
 * Frontend technologies to be slightly modernized.
   * Will probably go with what I have working for http://numenta.com, with a few more improvements:
-    * CSS: Try [BEM](http://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/)
+    * [WebPack](http://webpack.github.io/) to manage/load assets
+    * [BEM](http://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/) CSS syntaxing
 * Support a wide variety of clients! This is key for a serious open source project.
   * This means old/crazy browsers should be able to navigate the meat of the site easily.
 
