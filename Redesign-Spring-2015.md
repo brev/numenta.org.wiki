@@ -284,14 +284,16 @@ Social will be intermixed heavily throughout:
 
 * DOWNLOAD `/download/`
   * JS Autodetect and move best option to top!
-    * **HOW TO ORDER and NAV???** chicken and egg, done both ways
-    * Versions: 0.2 (Latest!), 0.1, 0.0a, etc.
-      * Stable vs Devel
-      * Release notes
-    * Platforms: Mac, Windows, Linux (and sub-flavors??)
+    * design ideas
+      * http://www.videolan.org/vlc/index.html
+      * https://owncloud.org/install/
+    * **1=** Platforms: Mac, Windows, Linux (and sub-flavors??)
       * Bins download: Pkgs/Formats: tgz, zip, pip, yum, brew, etc.
         * Checksums and instructions ?
       * Source download
+    * **2=** Versions: 0.2 (Latest!), 0.1, 0.0a, etc.
+      * Stable vs Devel
+      * Release notes
   * Stats? Download/Install/Usage/etc
     * Link/Relate to COMMUNITY:BuildStatus ?
   * PORTS `/download/ports/`
