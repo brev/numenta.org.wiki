@@ -136,7 +136,6 @@ Social will be intermixed heavily throughout:
 
 ### Pages and Sections
 
-
 #### HOME `/`
 
 * Welcome! Intro: 
@@ -150,6 +149,7 @@ Social will be intermixed heavily throughout:
     * Who What Why Where How simple
     * Features
     * Unique
+    * Why this is important.
     * Quotes/Praise
   * Small Nav restate links:
     * "Next, get STARTed! Then, DOCS, THEORY, COMMUNITY or LATEST for funs!"
@@ -177,6 +177,7 @@ Social will be intermixed heavily throughout:
   * Repos/Src
     * Link back to DOWNLOADS and START
   * Build
+    * need help? COMMUNITY link. (do this elsewhere too)
   * Test
   * Simple Mod
   * Examples
