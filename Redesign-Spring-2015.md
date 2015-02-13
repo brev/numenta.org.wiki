@@ -7,7 +7,7 @@ Table of Contents:
   1. [Visitor Aspects](Redesign-Spring-2015/#visitor-aspects)
   1. [Technology](Redesign-Spring-2015/#technology)
   1. [Design](Redesign-Spring-2015/#design)
-1. [Info Hierarchy](Redesign-Spring-2015/#info-heirarchy)
+1. [Info Hierarchy](Redesign-Spring-2015/#info-hierarchy)
 1. [Site Structure](Redesign-Spring-2015/#site-structure)
 1. [Effort](Redesign-Spring-2015/#effort)
 
