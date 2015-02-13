@@ -284,6 +284,7 @@ Social will be intermixed heavily throughout:
 
 * DOWNLOAD `/download/`
   * design ideas
+    * https://www.google.com/chrome/browser/desktop/index.html - more of an upsell page, with link to modal download selector.
     * http://www.videolan.org/vlc/index.html
     * https://owncloud.org/install/
   * JS Autodetect and move best option to top!
