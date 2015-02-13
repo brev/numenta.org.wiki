@@ -121,13 +121,13 @@ Social will be intermixed heavily throughout:
   * Logo (link to HOME)
   * "NuPIC" Title
   * "Numenta Platform for Machine Intelligence"
-* Search
 * Nav Links:
   * Start
   * Docs
   * Theory
   * Community
   * Latest
+* Search
 * Other Links:
   * DOWNLOAD big button?
   * Help: Link to COMMUNITY:Contact
