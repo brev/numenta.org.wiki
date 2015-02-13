@@ -2,12 +2,6 @@
 
 # Numenta.org Redux Spring 2015
 
-**Goals**:
-* 
-* To be the best Open Source project/community website in existence.
-
-## Context
-
 ### Previous Site
 
 * [Previous Design and Content](https://web.archive.org/web/20150124095826/http://numenta.org/)
@@ -36,6 +30,7 @@
 * Mobile First
 * Navigation to always include ICON + TEXT pairs
 * Serious Accessibilty focus. This is key for a serious open source project.
+
 
 ## Info Hierarchy
 
