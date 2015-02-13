@@ -1,7 +1,6 @@
-# Table of Contents
+## Table of Contents
 
-1. [Table of Contents](Redesign-Spring-2015/#table-of-contents)
-1. [Numenta.org Redesign](Redesign-Spring-2015/#numentaorg-redesign)
+1. [Top](Redesign-Spring-2015/)
   1. [Previous Site](Redesign-Spring-2015/#previous-site)
   1. [Visitor Aspects](Redesign-Spring-2015/#visitor-aspects)
   1. [Technology](Redesign-Spring-2015/#technology)
@@ -13,9 +12,6 @@
 1. [Effort](Redesign-Spring-2015/#effort)
   1. [Design](Redesign-Spring-2015/#design)
   1. [Develop](Redesign-Spring-2015/#develop)
-
-
-# Numenta.org Redesign
 
 ### Previous Site
 
