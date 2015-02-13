@@ -93,7 +93,7 @@ Social will be intermixed heavily throughout:
 
 ## Navigation
 
-#### Header
+### Header `/blah`
 
 * Brand
   * Logo (link to HOME)
@@ -111,7 +111,7 @@ Social will be intermixed heavily throughout:
   * FAQ
 * Breadcrumb Trail when in sub-pages
 
-#### Footer
+### Footer
 
 * Social Links
 * About Numenta
@@ -299,22 +299,29 @@ Social will be intermixed heavily throughout:
     1. Finish new Sitemap
     1. **Create JIRAs!!**
   1. Styleguide
-  1. URL Rewrite prep report (old sitemap => new sitemap)
-  1. Design Header, Homepage, Footer - Mobile First, Strong Calls to Action!!
+  1. Design: Header, Homepage, Footer - Mobile First, Strong Calls to Action!!
   1. Design page XXX
   1. Design page XXX
   1. Feedback on Designs from stakeholders and Iterations
   1. Feedback on Designs from Community ?? and Iterations ??
 1. Develop
-  1. Develop page XXX
-  1. Develop page XXX
-  1. Feedback on Staging site from stakeholders and Iterations
-  1. Feedback on Staging site from Community ?? and Iterations ??
-  1. Install Sitemap.xml plugin
-  1. Schema.org JSON-LD
-  1. RSS Feeds all good?
-  1. Bad URL report + rewrites
-  1. old /tools/, /docs/ dirs?
-  1. Hackathon slides JS update
-  1. Validations html, etc.
-  1. Accessibilty audit + Iterations
+  1. High Priority
+    1. Develop: Fork and Extract code skeleton from old site to start with. Test suite. Build. etc.
+      1. old /tools/, /docs/ dirs?
+    1. URL Rewrites (old sitemap => new sitemap)
+    1. Develop: Header, Homepage, Footer - Mobile First
+    1. Develop page XXX
+    1. Develop page XXX
+    1. Develop: Tests as we go along
+    1. Develop: Transition old site content to new site!
+    1. Feedback on Staging site from stakeholders and Iterations
+    1. Feedback on Staging site from Community ?? and Iterations ??
+    1. Accessibilty audit + Iterations
+  1. Lower Priority
+    1. RSS Feeds all good?
+    1. Install advanced Google Analytics asset tracking JS
+    1. Install Sitemap.xml plugin
+    1. Schema.org JSON-LD
+    1. Bad URL report + rewrite fixes
+    1. Hackathon slides JS update
+    1. Validations html, etc.
