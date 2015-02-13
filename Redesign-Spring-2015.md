@@ -32,7 +32,7 @@
 * Serious Accessibilty focus. This is key for a serious open source project.
 
 
-## Info Hierarchy
+# Info Hierarchy
 
 ### 0 Social
 
@@ -89,9 +89,9 @@ Social will be intermixed heavily throughout:
   * Media
 
 
-## Site Structure
+# Site Structure
 
-### Navigation
+## Navigation
 
 #### Header
 
@@ -132,7 +132,8 @@ Social will be intermixed heavily throughout:
   * Sitemap
 * Copyright
 
-### Pages and Sections
+
+## Pages and Sections
 
 *If any of the non-page Sections below become too complex, they'll be given their own subpage instead.*
 
@@ -289,17 +290,18 @@ Social will be intermixed heavily throughout:
 * SITEMAP `/sitemap`
 
 
-## Effort
+# Effort
 
 1. Design
   1. Prep
-    1. -Sync with Matt-
-    1. Matt recent Hackathon/Event changes merge in
-    1. Finish this document (new info hierarchy, etc)
+    1. **DONE** Sync with Matt
+    1. **DONE** Finish this document (new info hierarchy, etc)
     1. Finish new Sitemap
-    1. Styleguide!
     1. **Create JIRAs!!**
-  1. Design page XXX - Strong Calls to Action!!
+  1. Styleguide
+  1. URL Rewrite prep report (old sitemap => new sitemap)
+  1. Design Header, Homepage, Footer - Mobile First, Strong Calls to Action!!
+  1. Design page XXX
   1. Design page XXX
   1. Feedback on Designs from stakeholders and Iterations
   1. Feedback on Designs from Community ?? and Iterations ??
