@@ -349,14 +349,15 @@ Social will be intermixed heavily throughout:
 1. Develop: Transition old site content to new site!
 1. Feedback on Staging site from stakeholders and Iterations
 1. Feedback on Staging site from Community ?? and Iterations ??
-1. Accessibilty audit + Iterations
+1. Launch!!
 
 #### Lower Priority
 
 1. RSS Feeds all good?
 1. Install advanced Google Analytics asset tracking JS
 1. Install Sitemap.xml plugin
-1. Schema.org JSON-LD
-1. Bad URL report + rewrite fixes
-1. Hackathon slides JS update
 1. Validations html, etc.
+1. Accessibilty audit + Iterations
+1. Bad URL report + rewrite fixes
+1. Schema.org JSON-LD
+1. Hackathon slides JS update
