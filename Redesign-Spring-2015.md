@@ -258,7 +258,7 @@ _If any of the non-page Sections below become too complex, they'll be given thei
 * Overview/Link: COMMUNITY:CONTENT `/community/content/`
 * Link: Codes of CONDUCT `/community/conduct/`
   * link to Hackathons etc
-* LICENSE `/community/license/` 
+* LICENSE `/community/#license` 
   * Open Source desc
   * Dual-License and other
   * Patents
