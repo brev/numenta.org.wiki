@@ -160,7 +160,7 @@ Social will be intermixed heavily throughout:
 
 _If any of the non-page Sections below become too complex, they'll be given their own subpage instead._
 
-* **[New Sitemap](https://docs.google.com/a/numenta.com/drawings/d/1I40orEWNoTVowNT7CrN5m1MWAmmdgVZahVWs3IodsLo/edit?usp=sharing)**
+> [New Sitemap](https://docs.google.com/a/numenta.com/drawings/d/1I40orEWNoTVowNT7CrN5m1MWAmmdgVZahVWs3IodsLo/edit?usp=sharing)
 
 #### HOME `/`
 
