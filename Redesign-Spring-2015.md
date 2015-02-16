@@ -23,6 +23,10 @@
 * [Previous Sitemap](https://docs.google.com/a/numenta.com/drawings/d/1haT82gO9BkA3nutYQhEN-DnrlRc1CF1NuZmpznXwr9o/edit?usp=sharing)  
 * [Previous Traffic Map](https://docs.google.com/a/numenta.com/drawings/d/12JcNWn0QscE9f7PRIJIzDg5oFKqtsBOmwUPTThmmXU8/edit?usp=sharing)
 
+### New Site
+
+* [New Sitemap](https://docs.google.com/a/numenta.com/drawings/d/1I40orEWNoTVowNT7CrN5m1MWAmmdgVZahVWs3IodsLo/edit?usp=sharing)
+
 ### Visitor Aspects
 
 * First Time (50%) `vs` Heavy Returning
@@ -31,23 +35,7 @@
   * Beginner `...` Expert
 * Info Hierarchy (more below)
 
-### New Site
-
-#### Plans
-
-* [New Sitemap](https://docs.google.com/a/numenta.com/drawings/d/1I40orEWNoTVowNT7CrN5m1MWAmmdgVZahVWs3IodsLo/edit?usp=sharing)
-
-#### Technology
-  
-* No backend technology changes required.
-* Frontend technologies to be slightly modernized.
-  * Start with the core I have on http://numenta.com
-  * [WebPack](http://webpack.github.io/) to manage/load assets
-  * [BEM](http://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/) CSS syntaxing
-* Support a wide variety of clients! This is key for a serious open source project.
-  * This means old/crazy browsers should be able to navigate the meat of the site easily.
-
-#### Visual Design
+### Visual Design Goals
 
 * Mobile First
 * Navigation to always include ICON + TEXT pairs
@@ -58,6 +46,16 @@
   * [Couchbase](http://www.couchbase.com/)
   * [Kubernetes](http://kubernetes.io/)
   * [Taiga](https://taiga.io/)
+
+### Technology Goals
+  
+* No backend technology changes required.
+* Frontend technologies to be slightly modernized.
+  * Start with the core I have on http://numenta.com
+  * [WebPack](http://webpack.github.io/) to manage/load assets
+  * [BEM](http://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/) CSS syntaxing
+* Support a wide variety of clients! This is key for a serious open source project.
+  * This means old/crazy browsers should be able to navigate the meat of the site easily.
 
 
 # Info Hierarchy
