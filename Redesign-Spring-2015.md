@@ -31,7 +31,13 @@
   * Beginner `...` Expert
 * Info Hierarchy (more below)
 
-### Technology
+### New Site
+
+#### Plans
+
+* [New Sitemap](https://docs.google.com/a/numenta.com/drawings/d/1I40orEWNoTVowNT7CrN5m1MWAmmdgVZahVWs3IodsLo/edit?usp=sharing)
+
+#### Technology
   
 * No backend technology changes required.
 * Frontend technologies to be slightly modernized.
@@ -41,7 +47,7 @@
 * Support a wide variety of clients! This is key for a serious open source project.
   * This means old/crazy browsers should be able to navigate the meat of the site easily.
 
-### Visual Design
+#### Visual Design
 
 * Mobile First
 * Navigation to always include ICON + TEXT pairs
