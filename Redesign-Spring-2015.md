@@ -327,15 +327,7 @@ _If any of the non-page Sections below become too complex, they'll be given thei
   1. **DONE** Initial explorations on visual design (other cool sites), fonts, etc.
   1. **DONE** Finish this document (new info hierarchy, etc)
   1. **DONE** Finish [New Sitemap](https://docs.google.com/a/numenta.com/drawings/d/1I40orEWNoTVowNT7CrN5m1MWAmmdgVZahVWs3IodsLo/edit?usp=sharing)
-  1. Create GitHubIssues!
-1. Quick Styleguide
-1. Feedback on Designs from stakeholders and Iterations
-1. Design: Header, Homepage, Footer - Mobile First, Strong Calls to Action!!
-1. Design: page XXX
-1. Design: page XXX
-1. ... TBD
-1. Feedback on Designs from stakeholders and Iterations
-1. Feedback on Designs from Community ?? and Iterations ??
+  1. **DONE** Create GitHubIssues for Design: https://github.com/numenta/numenta.org/issues?q=is%3Aopen+is%3Aissue+label%3Adesign+assignee%3Abrev
 
 ### Develop
 
