@@ -28,8 +28,8 @@
 
 * [New Sitemap](https://docs.google.com/a/numenta.com/drawings/d/1I40orEWNoTVowNT7CrN5m1MWAmmdgVZahVWs3IodsLo/edit?usp=sharing)
 * New Tasks:
-  * [Design Tasks](https://github.com/numenta/numenta.org/issues?q=redux+in%3Atitle+is%3Aopen+is%3Aissue+label%3Adesign)
-  * **IN PROGRESS** [Development Tasks](https://github.com/numenta/numenta.org/issues?q=redux+in%3Atitle+is%3Aopen+is%3Aissue+label%3Aenhancement)
+  * **IN PROGRESS** [Design Tasks](https://github.com/numenta/numenta.org/issues?q=redux+in%3Atitle+is%3Aopen+is%3Aissue+label%3Adesign)
+  * **TODO** [Development Tasks](https://github.com/numenta/numenta.org/issues?q=redux+in%3Atitle+is%3Aopen+is%3Aissue+label%3Aenhancement)
 
 ### Visitor Aspects
 
