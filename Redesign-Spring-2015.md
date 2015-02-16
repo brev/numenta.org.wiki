@@ -77,14 +77,14 @@ Social will be intermixed heavily throughout:
 * Getting started with NuPIC. 
 * This will be near the top of HOME page. 
 * Help visitor Install and Run NuPIC, quick and easy.
+  * Need to handle cross-platform instructions.
 * Link to Docs, Theory, and Community content (below).
-* Need to handle cross-platform instructions.
 
 ### 3 Docs
 
 * NuPIC Code Documentation and Tech Reference. 
 * Small intro on the HOME page with links to many other specific DOCS pages under this section. 
-* From Beginner Tutorials to Advanced Topics and guides. 
+* From Beginner Tutorials, to Advanced Topics and guides. 
 * Link to Theory and Community content (below).
 
 ### 4 Theory
