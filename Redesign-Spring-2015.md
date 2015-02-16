@@ -199,11 +199,11 @@ Social will be intermixed heavily throughout:
 
 * Hero
   * Link back to START, DOWNLOADS, 
-* Tutorials/Examples `/docs/#examples`
 * Build `/docs/#build`
   * Repos/Src link-or-share with COMMUNITY:Project
   * help link: COMMUNITY:Contact
 * Test `/docs/#test`
+* Tutorials/Examples `/docs/#examples`
 * Guides/Manuals/Code Snippets `/docs/#guides`
 * APIs/Reference `/docs/#reference`
 * Wiki
