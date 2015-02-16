@@ -331,25 +331,21 @@ _If any of the non-page Sections below become too complex, they'll be given thei
 
 ### Development
 
-#### High Priority
-    
-1. Develop: Fork and Extract code skeleton from old site to start with. Test suite. Build. etc.
-  1. old /tools/, /docs/ dirs?
-1. URL Rewrites (old sitemap => new sitemap)
-1. ...
-1. Develop: Tests as we go along
-1. Develop: Transition old site content to new site!
-1. Feedback on Staging site from stakeholders and Iterations
-1. Feedback on Staging site from Community ?? and Iterations ??
-1. Launch!!
-
-#### Lower Priority
-
-1. RSS Feeds all good?
-1. Install advanced Google Analytics asset tracking JS
-1. Install Sitemap.xml plugin
-1. Validations html, etc.
-1. Accessibilty audit + Iterations
-1. Bad URL report + rewrite fixes
-1. Schema.org JSON-LD
-1. Hackathon slides JS update
+1. **DONE** Create [Development GitHub Issues](https://github.com/numenta/numenta.org/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement+assignee%3Abrev)
+  1. Develop: Fork and Extract code skeleton from old site to start with. Test suite. Build. etc.
+    1. old /tools/, /docs/ dirs?
+  1. URL Rewrites (old sitemap => new sitemap)
+  1. ...
+  1. Develop: Tests as we go along
+  1. Develop: Transition old site content to new site!
+  1. Feedback on Staging site from stakeholders and Iterations
+  1. Feedback on Staging site from Community ?? and Iterations ??
+  1. Launch!!
+  1. RSS Feeds all good?
+  1. Install advanced Google Analytics asset tracking JS
+  1. Install Sitemap.xml plugin
+  1. Validations html, etc.
+  1. Accessibilty audit + Iterations
+  1. Bad URL report + rewrite fixes
+  1. Schema.org JSON-LD
+  1. Hackathon slides JS update
