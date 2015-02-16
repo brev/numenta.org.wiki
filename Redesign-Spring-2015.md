@@ -239,7 +239,7 @@ _If any of the non-page Sections below become too complex, they'll be given thei
 #### COMMUNITY `/community/`
 
 * Hero
-* Mission `/community/#mission
+* Mission `/community/#mission`
 * Get Involve / Contrib - how to help / Contrib Guidelines `/community/#contrib`
   * link to contrib license
 * Project `/community/#project`
