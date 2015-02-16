@@ -327,9 +327,9 @@ _If any of the non-page Sections below become too complex, they'll be given thei
   1. **DONE** Initial explorations on visual design (other cool sites), fonts, etc.
   1. **DONE** Finish this document (new info hierarchy, etc)
   1. **DONE** Finish [New Sitemap](https://docs.google.com/a/numenta.com/drawings/d/1I40orEWNoTVowNT7CrN5m1MWAmmdgVZahVWs3IodsLo/edit?usp=sharing)
-  1. **DONE** Create GitHubIssues for Design: https://github.com/numenta/numenta.org/issues?q=is%3Aopen+is%3Aissue+label%3Adesign+assignee%3Abrev
+  1. **DONE** Create [Design GitHub Issues](https://github.com/numenta/numenta.org/issues?q=is%3Aopen+is%3Aissue+label%3Adesign+assignee%3Abrev)
 
-### Develop
+### Development
 
 #### High Priority
     
