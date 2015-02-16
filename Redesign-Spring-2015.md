@@ -314,7 +314,7 @@ _If any of the non-page Sections below become too complex, they'll be given thei
 * PRIVACY policy `/community/license/privacy/`
 * TERMS of usage `/community/license/terms/`
 * SITEMAP `/sitemap/`
-* 404 error page `/404`
+* 404 error page `/*`
 
 
 # Effort
