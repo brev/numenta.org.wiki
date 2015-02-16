@@ -336,10 +336,7 @@ _If any of the non-page Sections below become too complex, they'll be given thei
 1. Develop: Fork and Extract code skeleton from old site to start with. Test suite. Build. etc.
   1. old /tools/, /docs/ dirs?
 1. URL Rewrites (old sitemap => new sitemap)
-1. Develop: Header, Homepage, Footer - Mobile First
-1. Develop: page XXX
-1. Develop: page XXX
-1. ... TBD
+1. ...
 1. Develop: Tests as we go along
 1. Develop: Transition old site content to new site!
 1. Feedback on Staging site from stakeholders and Iterations
