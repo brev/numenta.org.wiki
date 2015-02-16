@@ -307,7 +307,7 @@ _If any of the non-page Sections below become too complex, they'll be given thei
   * What's next after Downloading? link: START, DOCS
   * Stats? Download/Install/Usage/etc
     * Link/Relate to COMMUNITY:BuildStatus ?
-  * PORTS `/download/ports/`
+  * Ports `/download/#ports`
 * SEARCH results `/search/`
 * FAQ `/faq/`
 * PRIVACY policy `/community/license/privacy/`
