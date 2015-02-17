@@ -332,7 +332,7 @@ _If any of the non-page Sections below become too complex, they'll be given thei
 1. **DONE** Finish [New Sitemap](https://docs.google.com/a/numenta.com/drawings/d/1I40orEWNoTVowNT7CrN5m1MWAmmdgVZahVWs3IodsLo/edit?usp=sharing)
 1. **DONE** Create [Design GitHub Issues](https://github.com/numenta/numenta.org/issues?q=redux+in%3Atitle+is%3Aopen+is%3Aissue+label%3Adesign)
 
-### Development
+### Project Development
 
 1. Create [Development GitHub Issues](https://github.com/numenta/numenta.org/issues?q=redux+in%3Atitle+is%3Aopen+is%3Aissue+label%3Aenhancement)
   1. Develop: Fork and Extract code skeleton from old site to start with. Test suite. Build. etc.
