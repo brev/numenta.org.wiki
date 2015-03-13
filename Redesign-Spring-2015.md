@@ -314,32 +314,10 @@ Social will be intermixed heavily throughout:
 
 # Effort
 
-### Project Design
-
 1. **DONE** Sync with Matt
 1. **DONE** Brev familiarize with old site: Sitemap, Traffic, Analytics, etc.
 1. **DONE** Initial explorations on visual design (other cool sites), fonts, etc.
 1. **DONE** Finish this document (new info hierarchy, etc)
 1. **DONE** Finish [New Sitemap](https://docs.google.com/a/numenta.com/drawings/d/1I40orEWNoTVowNT7CrN5m1MWAmmdgVZahVWs3IodsLo/edit?usp=sharing)
-1. **DONE** Create and Start [Design GitHub Issues](https://github.com/numenta/numenta.org/issues?q=redux+in%3Atitle+is%3Aopen+is%3Aissue+label%3Adesign)
-
-### Project Development
-
-1. Create [Development GitHub Issues](https://github.com/numenta/numenta.org/issues?q=redux+in%3Atitle+is%3Aopen+is%3Aissue+label%3Aenhancement)
-  1. Develop: Fork and Extract code skeleton from old site to start with. Test suite. Build. etc.
-    1. old /tools/, /docs/ dirs?
-  1. URL Rewrites (old sitemap => new sitemap)
-  1. ...
-  1. Develop: Tests as we go along
-  1. Develop: Transition old site content to new site!
-  1. Feedback on Staging site from stakeholders and Iterations
-  1. Feedback on Staging site from Community ?? and Iterations ??
-  1. Launch!!
-  1. RSS Feeds all good?
-  1. Install advanced Google Analytics asset tracking JS
-  1. Install Sitemap.xml plugin
-  1. Validations html, etc.
-  1. Accessibilty audit + Iterations
-  1. Bad URL report + rewrite fixes
-  1. Schema.org JSON-LD
-  1. Hackathon slides JS update
+1. **DONE** Create and Start [GitHub Task Issues](https://github.com/numenta/numenta.org/issues?q=redux+in%3Atitle+is%3Aopen)
+1. **DONE** Kick off design and devel work, tracking on kanban board: 
