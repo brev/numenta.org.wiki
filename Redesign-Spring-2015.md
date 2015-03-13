@@ -320,4 +320,4 @@ Social will be intermixed heavily throughout:
 1. **DONE** Finish this document (new info hierarchy, etc)
 1. **DONE** Finish [New Sitemap](https://docs.google.com/a/numenta.com/drawings/d/1I40orEWNoTVowNT7CrN5m1MWAmmdgVZahVWs3IodsLo/edit?usp=sharing)
 1. **DONE** Create and Start [GitHub Task Issues](https://github.com/numenta/numenta.org/issues?q=redux+in%3Atitle+is%3Aopen)
-1. **DONE** Kick off design and devel work, tracking on kanban board: 
+1. **DONE** Kick off design and devel work, tracking on kanban board: https://waffle.io/numenta/numenta.org
