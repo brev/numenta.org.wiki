@@ -162,7 +162,6 @@ Social will be intermixed heavily throughout:
 
 > **[New Sitemap](https://docs.google.com/a/numenta.com/drawings/d/1I40orEWNoTVowNT7CrN5m1MWAmmdgVZahVWs3IodsLo/edit?usp=sharing)**
 
-_If any of the non-page Sections below become too complex, they'll be given their own subpage instead._
 
 #### HOME `/`
 
@@ -193,107 +192,88 @@ _If any of the non-page Sections below become too complex, they'll be given thei
       * Run Examples
       * Run Tests
         * Lead 2 DOCS:Build and FAQ
-* Docs `/#docs` - lead+link into DOCS page/sections
-* Theory `/#theory` - lead+link into THEORY page/sections
-* Community `/#community` - lead+link into COMMUNITY page/sections
+* Docs `/#docs`
+  * Build
+    * Repos/Src link-or-share with COMMUNITY:Project
+    * help link: COMMUNITY:Contact
+  * Test
+  * Tutorials/Examples
+  * Guides/Manuals/Code Snippets
+  * APIs/Reference
+  * Wiki
+  * FAQ link
+  * Help link > COMMUNITY:Contact
+  * Link to THEORY and COMMUNITY
+* Theory `/#theory`
+  * NuPIC
+    * Who What Why Where When How detailed
+    * Expanded Feature Lists? Elucidate short homepage nuggets.
+      * Unique, Streaming, Fast vs Big Data, For All, Open Source
+  * Neuro/Brains
+  * HTM
+    * Online Learning
+    * SDRs
+  * Quotes/Praise
+  * @ Theory Mailing List signup bar
+  * Whitepaper
+  * Intro+link to COMMUNITY:RoadMap
+  * Intro+Link to COMMUNITY:Licenses
+  * Wiki
+  * FAQ
+  * Lead 2 COMMUNITY
+* Community `/#community`
   * Mailing List signup block?
-* Latest `/#latest` - lead+link into Blogs, News, etc.
+  * Mission
+  * Get Involve / Contrib - how to help / Contrib Guidelines
+    * link to contrib license
+  * Project
+    * Build Status
+      * And link/relate to DOWNLOAD:Stats
+    * Repos/Src
+    * Bugs, Iss, PR
+  * Team
+    * Major Bios
+    * Committers list
+    * Contributors list
+  * Contact (aka Help!)
+    * Mailing Lists
+    * IRC/Chat
+    * Groups
+    * Meetups
+    * Other Contact methods, etc.
+    * Links: to FAQ, DOCS, START, other Help methods, etc.
+  * Roadmap / What's Next
+  * Overview/Link: COMMUNITY:CONTENT `/community/content/`  
+  * Link: Codes of CONDUCT `/community/conduct/`
+    * link to Hackathons etc
+  * Link to LICENSE page
+  * Link: Wiki, FAQ, DOCS
+* Latest `/#latest` - lead+link into BLOGS, NEWS, EVENTS, and MEDIA/PRESS
 
-#### DOCS `/docs/`
-
-* Hero
-  * Link back to START, DOWNLOADS, 
-* Build `/docs/#build`
-  * Repos/Src link-or-share with COMMUNITY:Project
-  * help link: COMMUNITY:Contact
-* Test `/docs/#test`
-* Tutorials/Examples `/docs/#examples`
-* Guides/Manuals/Code Snippets `/docs/#guides`
-* APIs/Reference `/docs/#reference`
-* Wiki
-* FAQ link
-* Help link > COMMUNITY:Contact
-* Link to THEORY and COMMUNITY
-
-#### THEORY `/theory/`
-
-* Hero
-* NuPIC `/theory/#nupic`
-  * Who What Why Where When How detailed
-  * Expanded Feature Lists? Elucidate short homepage nuggets.
-    * Unique, Streaming, Fast vs Big Data, For All, Open Source
-* Neuro/Brains `/theory/#neuro`
-* HTM `/theory/#htm`
-  * Online Learning
-  * SDRs
-* Quotes/Praise
-* @ Theory Mailing List signup bar
-* Whitepaper `/theory/#whitepaper`
-* Intro+link to COMMUNITY:RoadMap
-* Intro+Link to COMMUNITY:Licenses
-* Wiki
-* FAQ
-* Lead 2 COMMUNITY
-
-#### COMMUNITY `/community/`
-
-* Hero
-* Mission `/community/#mission`
-* Get Involve / Contrib - how to help / Contrib Guidelines `/community/#contrib`
-  * link to contrib license
-* Project `/community/#project`
-  * Build Status
-    * And link/relate to DOWNLOAD:Stats
-  * Repos/Src
-  * Bugs, Iss, PR
-* Team `/community/#team`
-  * Major Bios
-  * Committers list
-  * Contributors list
-* Contact `/community/#contact` (aka Help!)
-  * Mailing Lists
-  * IRC/Chat
-  * Groups
-  * Meetups
-  * Other Contact methods, etc.
-  * Links: to FAQ, DOCS, START, other Help methods, etc.
-* Roadmap / What's Next `/community/#roadmap`
-* Overview/Link: COMMUNITY:CONTENT `/community/content/`
-* Link: Codes of CONDUCT `/community/conduct/`
-  * link to Hackathons etc
-* LICENSE `/community/#license` 
-  * Open Source desc
-  * Dual-License and other
-  * Patents
-  * CONTRIButor license `/community/license/contrib/` - link back to contrib guidelines
-  * Translations
-* Link: Wiki, FAQ, DOCS
-
-#### LATEST
-
-* BLOG `/blog/`
+#### BLOG `/blog/`
   * BLOGITEMs `/blog/*`
-* NEWS `/news/`
+
+#### NEWS `/news/`
   * NEWSITEMs `/news/*`
-* EVENTS `/events/`
-  * Non-detail-page events:
-    * Calendar
-    * Sprint Plan or Development Progress Review (every other week)
-    * Open Office Hr (1x month)
-  * EVENTITEMs `/events/*`
-    * Types (how to relate to NEWS and BLOGs?) ???
-      * HACKathons (2x year)
-      * Meetups (hackathon, random, every 2 or 3 months)
-      * other (SON) / etc.
-    * Pages should contain:
-      * Maps + Geo
-      * Link to codes of CONDUCT
-* MEDIA `/media/`
+
+#### EVENTS `/events/`
+    * Non-detail-page events:
+      * Calendar
+        * Sprint Plan or Development Progress Review (every other week)
+      * Open Office Hr (1x month)
+    * EVENTITEMs `/events/*`
+      * Types (how to relate to NEWS and BLOGs?) ???
+        * HACKathons (2x year)
+        * Meetups (hackathon, random, every 2 or 3 months)
+        * other (SON) / etc.
+      * Pages should contain:
+        * Maps + Geo
+        * Link to codes of CONDUCT
+
+#### MEDIA `/media/` (press media and/or mentions)
   * MEDIAITEMs `/media/*`
 
-#### Other
-
-* DOWNLOAD `/download/`
+#### DOWNLOAD `/download/` **(Obsolete???)**
   * design ideas
     * http://www.couchbase.com/nosql-databases/downloads
     * https://www.google.com/chrome/browser/desktop/index.html - more of an upsell page, with link to modal download selector. simple/modern = 1 big button, version detailed inside, link to others.
@@ -311,12 +291,25 @@ _If any of the non-page Sections below become too complex, they'll be given thei
   * Stats? Download/Install/Usage/etc
     * Link/Relate to COMMUNITY:BuildStatus ?
   * Ports `/download/#ports`
-* SEARCH results `/search/`
-* FAQ `/faq/`
-* PRIVACY policy `/community/license/privacy/`
-* TERMS of usage `/community/license/terms/`
-* SITEMAP `/sitemap/`
-* 404 error page `/*`
+
+#### LICENSE `/community/license/` 
+  * Open Source desc
+  * Dual-License and other
+  * Patents
+  * CONTRIButor license `/community/license/contrib/` - link back to contrib guidelines
+  * Translations
+
+#### SEARCH results `/search/`
+
+#### FAQ `/faq/`
+
+#### PRIVACY policy `/community/license/privacy/`
+
+#### TERMS of usage `/community/license/terms/`
+
+#### SITEMAP `/sitemap/`
+
+#### 404 error page `/*`
 
 
 # Effort
