@@ -257,18 +257,18 @@ Social will be intermixed heavily throughout:
   * NEWSITEMs `/news/*`
 
 #### EVENTS `/events/`
-    * Non-detail-page events:
-      * Calendar
-        * Sprint Plan or Development Progress Review (every other week)
-      * Open Office Hr (1x month)
-    * EVENTITEMs `/events/*`
-      * Types (how to relate to NEWS and BLOGs?) ???
-        * HACKathons (2x year)
-        * Meetups (hackathon, random, every 2 or 3 months)
-        * other (SON) / etc.
-      * Pages should contain:
-        * Maps + Geo
-        * Link to codes of CONDUCT
+  * Non-detail-page events:
+    * Calendar
+      * Sprint Plan or Development Progress Review (every other week)
+    * Open Office Hr (1x month)
+  * EVENTITEMs `/events/*`
+    * Types (how to relate to NEWS and BLOGs?) ???
+      * HACKathons (2x year)
+      * Meetups (hackathon, random, every 2 or 3 months)
+      * other (SON) / etc.
+    * Pages should contain:
+      * Maps + Geo
+      * Link to codes of CONDUCT
 
 #### MEDIA `/media/` (press media and/or mentions)
   * MEDIAITEMs `/media/*`
